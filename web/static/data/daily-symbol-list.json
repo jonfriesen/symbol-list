@@ -1,5 +1,5 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-30",
  "data": [
   {
    "symbol": "ONE",
@@ -5942,10 +5942,6 @@
     {
      "name": "Freeman Gold Corp.",
      "symbol": "FMAN"
-    },
-    {
-     "name": "Freeman Gold Corp. wt. 29Nov2026",
-     "symbol": "FMAN.WT.U"
     }
    ]
   },
@@ -51410,12 +51406,6 @@
    "yahoo_symbol": "ATLC"
   },
   {
-   "symbol": "ATLCL",
-   "name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "ATLCL"
-  },
-  {
    "symbol": "ATLCP",
    "name": "Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -54630,12 +54620,6 @@
    "name": "Codere Online Luxembourg, S.A. - Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "CDRO"
-  },
-  {
-   "symbol": "CDROW",
-   "name": "Codere Online Luxembourg, S.A. - Warrants",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "CDROW"
   },
   {
    "symbol": "CDT",
@@ -58749,7 +58733,7 @@
   },
   {
    "symbol": "EVRL",
-   "name": "Everli Global Holdings - Class A Ordinary Shares",
+   "name": "Everli Global Holdings - Class A Common Stock",
    "exchange": "NASDAQ Global MarketSM",
    "yahoo_symbol": "EVRL"
   },
@@ -71336,12 +71320,6 @@
    "yahoo_symbol": "PBHC"
   },
   {
-   "symbol": "PBK",
-   "name": "PowerBank Corporation - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "PBK"
-  },
-  {
    "symbol": "PBLS",
    "name": "Parabilis Medicines, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -72306,6 +72284,12 @@
    "name": "Pool Corporation - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "POOL"
+  },
+  {
+   "symbol": "POWB",
+   "name": "PowerBank Corporation - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "POWB"
   },
   {
    "symbol": "POWI",
@@ -84896,12 +84880,6 @@
    "yahoo_symbol": "BORR"
   },
   {
-   "symbol": "BOW",
-   "name": "Bowhead Specialty Holdings Inc. Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "BOW"
-  },
-  {
    "symbol": "BOX",
    "name": "Box, Inc. Class A Common Stock",
    "exchange": "NYSE",
@@ -86811,7 +86789,7 @@
   },
   {
    "symbol": "CWT",
-   "name": "California Water Service Group Common Stock",
+   "name": "Watermark Utilities Common Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "CWT"
   },
@@ -87474,12 +87452,6 @@
    "name": "Duke Energy Corporation Corporate Units",
    "exchange": "NYSE",
    "yahoo_symbol": "DUKU"
-  },
-  {
-   "symbol": "DV",
-   "name": "DoubleVerify Holdings, Inc. Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "DV"
   },
   {
    "symbol": "DVA",
@@ -93699,7 +93671,7 @@
   },
   {
    "symbol": "NCA",
-   "name": "Nuveen California Municipal Value Fund",
+   "name": "Nuveen California Municipal Income Fund Common Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "NCA"
   },
@@ -94119,7 +94091,7 @@
   },
   {
    "symbol": "NNY",
-   "name": "Nuveen New York Municipal Value Fund Common Stock",
+   "name": "Nuveen New York Municipal Income Fund Common Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "NNY"
   },
