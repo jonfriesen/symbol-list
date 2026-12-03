@@ -1,332 +1,240 @@
 {
  "added": [
   {
-   "symbol": "AVTC",
-   "name": "Aventus Capital Inc.",
+   "symbol": "ANVL",
+   "name": "Anvil Gold \u0026 Copper Inc.",
    "exchange": "TSXV",
-   "yahoo_symbol": "AVTC.V",
+   "yahoo_symbol": "ANVL.V",
    "instruments": [
     {
-     "name": "Aventus Capital Inc.",
-     "symbol": "AVTC"
+     "name": "Anvil Gold \u0026 Copper Inc.",
+     "symbol": "ANVL"
     }
    ]
   },
   {
-   "symbol": "NFTR",
-   "name": "NFTR Technologies Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "NFTR.V",
-   "instruments": [
-    {
-     "name": "NFTR Technologies Inc.",
-     "symbol": "NFTR"
-    }
-   ]
-  },
-  {
-   "symbol": "DJBL",
-   "name": "Desjardins Balanced ETF",
+   "symbol": "BGG",
+   "name": "BG Gold Corporation",
    "exchange": "TSX",
-   "yahoo_symbol": "DJBL.TO",
+   "yahoo_symbol": "BGG.TO",
    "instruments": [
     {
-     "name": "Desjardins Blncd ETF",
-     "symbol": "DJBL"
+     "name": "BG Gold Corporation",
+     "symbol": "BGG"
     }
    ]
   },
   {
-   "symbol": "DJCN",
-   "name": "Desjardins Conservative ETF",
+   "symbol": "BNCC",
+   "name": "Brookfield Canada Corporation",
    "exchange": "TSX",
-   "yahoo_symbol": "DJCN.TO",
+   "yahoo_symbol": "BNCC.TO",
    "instruments": [
     {
-     "name": "Desjardins Cons ETF",
-     "symbol": "DJCN"
+     "name": "Brookfield Canada Cr",
+     "symbol": "BNCC"
     }
    ]
   },
   {
-   "symbol": "DJEQ",
-   "name": "Desjardins Equity ETF",
+   "symbol": "EUHI",
+   "name": "Ninepoint Enhanced Canadian Utilities HighShares ETF",
    "exchange": "TSX",
-   "yahoo_symbol": "DJEQ.TO",
+   "yahoo_symbol": "EUHI.TO",
    "instruments": [
     {
-     "name": "Desjardins Equity E",
-     "symbol": "DJEQ"
+     "name": "Ninepoint En Cd U HS",
+     "symbol": "EUHI"
     }
    ]
   },
   {
-   "symbol": "DJGR",
-   "name": "Desjardins Growth ETF",
+   "symbol": "EPHI",
+   "name": "Ninepoint Enhanced Global Commodity Producers HighShares ETF",
    "exchange": "TSX",
-   "yahoo_symbol": "DJGR.TO",
+   "yahoo_symbol": "EPHI.TO",
    "instruments": [
     {
-     "name": "Desjardins Growth E",
-     "symbol": "DJGR"
+     "name": "Ninepoint EhGlC P HS",
+     "symbol": "EPHI"
     }
    ]
   },
   {
-   "symbol": "DUHY",
-   "name": "Desjardins US High Yield Bond Index ETF",
+   "symbol": "EQHI",
+   "name": "Ninepoint Enhanced Global Technology HighShares ETF",
    "exchange": "TSX",
-   "yahoo_symbol": "DUHY.TO",
+   "yahoo_symbol": "EQHI.TO",
    "instruments": [
     {
-     "name": "Desjardins US H Y B ",
-     "symbol": "DUHY"
+     "name": "Ninepoint En Gl T HS",
+     "symbol": "EQHI"
     }
    ]
   },
   {
-   "symbol": "COPX",
-   "name": "Global X Copper Miners Index ETF",
+   "symbol": "EBHI",
+   "name": "Ninepoint Enhanced U.S. Banks HighShares ETF",
    "exchange": "TSX",
-   "yahoo_symbol": "COPX.TO",
+   "yahoo_symbol": "EBHI.TO",
    "instruments": [
     {
-     "name": "GblX Copper Ppd InxA",
-     "symbol": "COPX"
+     "name": "Ninepoint En US B HS",
+     "symbol": "EBHI"
     }
    ]
   },
   {
-   "symbol": "LITX",
-   "name": "Global X Lithium \u0026 Battery Tech Index ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "LITX.TO",
-   "instruments": [
-    {
-     "name": "GblX LithiumProd Inx",
-     "symbol": "LITX"
-    }
-   ]
+   "symbol": "AGII",
+   "name": "REX AI Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "AGII"
   },
   {
-   "symbol": "BOTZ",
-   "name": "Global X Robotics \u0026 Artificial Intelligence Index ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "BOTZ.TO",
-   "instruments": [
-    {
-     "name": "GblX Robotics\u0026AI Ind",
-     "symbol": "BOTZ"
-    },
-    {
-     "name": "GblX Robot\u0026AI Inx US",
-     "symbol": "BOTZ.U"
-    }
-   ]
+   "symbol": "AGXI",
+   "name": "Ace Green Holdings, Inc. - Common stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "AGXI"
   },
   {
-   "symbol": "URA",
-   "name": "Global X Uranium Index ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "URA.TO",
-   "instruments": [
-    {
-     "name": "GblX Uranium Inx E A",
-     "symbol": "URA"
-    }
-   ]
+   "symbol": "CGII",
+   "name": "REX Crypto Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CGII"
   },
   {
-   "symbol": "NAU",
-   "name": "NevGold Corp.",
-   "exchange": "TSX",
-   "yahoo_symbol": "NAU.TO",
-   "instruments": [
-    {
-     "name": "NevGold Corp",
-     "symbol": "NAU"
-    }
-   ]
+   "symbol": "ELRY",
+   "name": "Elroy Air, Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ELRY"
   },
   {
-   "symbol": "VEM",
-   "name": "Vanguard FTSE Emerging Markets All Cap Index Direct ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "VEM.TO",
-   "instruments": [
-    {
-     "name": "Vanguard FTSE EM A C",
-     "symbol": "VEM"
-    }
-   ]
+   "symbol": "ELRYW",
+   "name": "Elroy Air, Inc. - Warrant",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ELRYW"
+  },
+  {
+   "symbol": "FII",
+   "name": "REX FANG \u0026 Innovation Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "FII"
+  },
+  {
+   "symbol": "NDII",
+   "name": "REX Nasdaq-100 Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NDII"
+  },
+  {
+   "symbol": "NLST",
+   "name": "Netlist, Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "NLST"
+  },
+  {
+   "symbol": "RACV",
+   "name": "Research Alliance Corporation V - Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "RACV"
+  },
+  {
+   "symbol": "SUPA",
+   "name": "Superplanet, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "SUPA"
+  },
+  {
+   "symbol": "NG",
+   "name": "NovaGold Corp Voting Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "NG"
+  },
+  {
+   "symbol": "PBT",
+   "name": "PBT Land and Minerals, Inc. Class A Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "PBT"
   }
  ],
  "removed": [
   {
-   "symbol": "VAL.W",
-   "name": "Valaris Limited Warrants",
-   "exchange": "NYSE",
-   "yahoo_symbol": "VAL.W"
+   "symbol": "PIIIW",
+   "name": "P3 Health Partners Inc. - Warrant",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "PIIIW"
   },
   {
-   "symbol": "COPP",
-   "name": "Global X Copper Producers Index ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "COPP.TO",
-   "instruments": [
-    {
-     "name": "GblX Copper Ppd InxA",
-     "symbol": "COPP"
-    }
-   ]
+   "symbol": "CINGW",
+   "name": "Cingulate Inc. - Warrants",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CINGW"
   },
   {
-   "symbol": "PSNL",
-   "name": "Personalis, Inc. - Common Stock",
+   "symbol": "IPXGU",
+   "name": "Inection Point Acquisition Corp. VII  - Unit",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "PSNL"
+   "yahoo_symbol": "IPXGU"
   },
   {
-   "symbol": "HFSP",
-   "name": "TradersAI Large Cap Equity \u0026 Cash ETF",
+   "symbol": "BNT",
+   "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BNT"
+  },
+  {
+   "symbol": "XPLR",
+   "name": "Xplore Resources Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "XPLR.V",
+   "instruments": [
+    {
+     "name": "Xplore Resources Corp.",
+     "symbol": "XPLR"
+    }
+   ]
+  },
+  {
+   "symbol": "IPXG",
+   "name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "HFSP"
+   "yahoo_symbol": "IPXG"
   },
   {
-   "symbol": "AVTS",
-   "name": "Aventus Capital Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "AVTS.V",
+   "symbol": "IPXGW",
+   "name": "Inection Point Acquisition Corp. VII  - Warrant",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXGW"
+  },
+  {
+   "symbol": "SLE",
+   "name": "Super League Enterprise, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "SLE"
+  },
+  {
+   "symbol": "BZFDW",
+   "name": "BuzzFeed, Inc. - Warrant",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "BZFDW"
+  },
+  {
+   "symbol": "BNT",
+   "name": "Brookfield Wealth Solutions Ltd.",
+   "exchange": "TSX",
+   "yahoo_symbol": "BNT.TO",
    "instruments": [
     {
-     "name": "Aventus Capital Inc.",
-     "symbol": "AVTS"
+     "name": "Brookfld Wlth SolLtd",
+     "symbol": "BNT"
     }
    ]
   },
   {
-   "symbol": "VAL",
-   "name": "Valaris Limited Common Shares",
-   "exchange": "NYSE",
-   "yahoo_symbol": "VAL"
-  },
-  {
-   "symbol": "DSGR",
-   "name": "Distribution Solutions Group, Inc. - Common Stock",
+   "symbol": "TECH",
+   "name": "Bio-Techne Corp - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "DSGR"
-  },
-  {
-   "symbol": "PBT",
-   "name": "Permian Basin Royalty Trust Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "PBT"
-  },
-  {
-   "symbol": "SST",
-   "name": "System1, Inc. Class A Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "SST"
-  },
-  {
-   "symbol": "GRABW",
-   "name": "Grab Holdings Limited - Warrant",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "GRABW"
-  },
-  {
-   "symbol": "RBOT",
-   "name": "Global X Robotics \u0026 AI Index ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "RBOT.TO",
-   "instruments": [
-    {
-     "name": "GblX Robotics\u0026AI Ind",
-     "symbol": "RBOT"
-    },
-    {
-     "name": "GblX Robot\u0026AI Inx US",
-     "symbol": "RBOT.U"
-    }
-   ]
-  },
-  {
-   "symbol": "CRMT",
-   "name": "America's Car-Mart, Inc. - Common Stock",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "CRMT"
-  },
-  {
-   "symbol": "HZO",
-   "name": "MarineMax, Inc.  (FL) Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "HZO"
-  },
-  {
-   "symbol": "NAU",
-   "name": "Nevgold Corp.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "NAU.V",
-   "instruments": [
-    {
-     "name": "Nevgold Corp.",
-     "symbol": "NAU"
-    }
-   ]
-  },
-  {
-   "symbol": "HURA",
-   "name": "Global X Uranium Index ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "HURA.TO",
-   "instruments": [
-    {
-     "name": "GblX Uranium Inx E A",
-     "symbol": "HURA"
-    }
-   ]
-  },
-  {
-   "symbol": "JWEL",
-   "name": "Jamieson Wellness Inc.",
-   "exchange": "TSX",
-   "yahoo_symbol": "JWEL.TO",
-   "instruments": [
-    {
-     "name": "Jamieson Wellness",
-     "symbol": "JWEL"
-    }
-   ]
-  },
-  {
-   "symbol": "NG",
-   "name": "Novagold Resources Inc.",
-   "exchange": "NYSE MKT",
-   "yahoo_symbol": "NG"
-  },
-  {
-   "symbol": "AES",
-   "name": "The AES Corporation Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "AES"
-  },
-  {
-   "symbol": "HLIT",
-   "name": "Global X Lithium Producers Index ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "HLIT.TO",
-   "instruments": [
-    {
-     "name": "GblX LithiumProd Inx",
-     "symbol": "HLIT"
-    }
-   ]
-  },
-  {
-   "symbol": "NMZ.R",
-   "name": "Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",
-   "exchange": "NYSE",
-   "yahoo_symbol": "NMZ.R"
+   "yahoo_symbol": "TECH"
   }
  ]
 }
