@@ -1,240 +1,202 @@
 {
  "added": [
   {
-   "symbol": "ANVL",
-   "name": "Anvil Gold \u0026 Copper Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "ANVL.V",
-   "instruments": [
-    {
-     "name": "Anvil Gold \u0026 Copper Inc.",
-     "symbol": "ANVL"
-    }
-   ]
-  },
-  {
-   "symbol": "BGG",
-   "name": "BG Gold Corporation",
+   "symbol": "BNPR.PF.A",
+   "name": "Brookfield Corporation",
    "exchange": "TSX",
-   "yahoo_symbol": "BGG.TO",
+   "yahoo_symbol": "BNPR.PF.A.TO",
    "instruments": [
     {
-     "name": "BG Gold Corporation",
-     "symbol": "BGG"
+     "name": "Brookfld Corp. Pr 32",
+     "symbol": "BNPR.PF.A"
+    },
+    {
+     "name": "Brookfld Corp. Pr 34",
+     "symbol": "BNPR.PF.B"
+    },
+    {
+     "name": "Brookfld Corp. Pr 36",
+     "symbol": "BNPR.PF.C"
+    },
+    {
+     "name": "Brookfld Corp. Pr 37",
+     "symbol": "BNPR.PF.D"
+    },
+    {
+     "name": "Brookfld Corp. Pr 38",
+     "symbol": "BNPR.PF.E"
+    },
+    {
+     "name": "Brookfld Corp Pr 40",
+     "symbol": "BNPR.PF.F"
+    },
+    {
+     "name": "Brookfld Corp. Pr 42",
+     "symbol": "BNPR.PF.G"
+    },
+    {
+     "name": "Brookfld Corp. Pr 46",
+     "symbol": "BNPR.PF.I"
+    },
+    {
+     "name": "Brookfld Corp. Pr 48",
+     "symbol": "BNPR.PF.J"
+    },
+    {
+     "name": "Brookfield CoA PR54",
+     "symbol": "BNPR.PF.M"
+    },
+    {
+     "name": "Brookfield Crp Sr 56",
+     "symbol": "BNPR.PF.N"
+    },
+    {
+     "name": "Brookfld Corp Pr 2",
+     "symbol": "BNPR.PR.B"
+    },
+    {
+     "name": "Brookfld Corp Pr 4",
+     "symbol": "BNPR.PR.C"
+    },
+    {
+     "name": "Brookfld Corp Pr 13",
+     "symbol": "BNPR.PR.K"
+    },
+    {
+     "name": "Brookfld Corp Pr 17",
+     "symbol": "BNPR.PR.M"
+    },
+    {
+     "name": "Brookfld Corp Pr 18",
+     "symbol": "BNPR.PR.N"
+    },
+    {
+     "name": "Brookfld Corp. Pr 24",
+     "symbol": "BNPR.PR.R"
+    },
+    {
+     "name": "Brookfld Corp. Pr 26",
+     "symbol": "BNPR.PR.T"
+    },
+    {
+     "name": "Brookfld Corp. Pr 28",
+     "symbol": "BNPR.PR.X"
+    },
+    {
+     "name": "Brookfld Corp. Pr 30",
+     "symbol": "BNPR.PR.Z"
     }
    ]
   },
   {
-   "symbol": "BNCC",
-   "name": "Brookfield Canada Corporation",
-   "exchange": "TSX",
-   "yahoo_symbol": "BNCC.TO",
-   "instruments": [
-    {
-     "name": "Brookfield Canada Cr",
-     "symbol": "BNCC"
-    }
-   ]
-  },
-  {
-   "symbol": "EUHI",
-   "name": "Ninepoint Enhanced Canadian Utilities HighShares ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "EUHI.TO",
-   "instruments": [
-    {
-     "name": "Ninepoint En Cd U HS",
-     "symbol": "EUHI"
-    }
-   ]
-  },
-  {
-   "symbol": "EPHI",
-   "name": "Ninepoint Enhanced Global Commodity Producers HighShares ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "EPHI.TO",
-   "instruments": [
-    {
-     "name": "Ninepoint EhGlC P HS",
-     "symbol": "EPHI"
-    }
-   ]
-  },
-  {
-   "symbol": "EQHI",
-   "name": "Ninepoint Enhanced Global Technology HighShares ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "EQHI.TO",
-   "instruments": [
-    {
-     "name": "Ninepoint En Gl T HS",
-     "symbol": "EQHI"
-    }
-   ]
-  },
-  {
-   "symbol": "EBHI",
-   "name": "Ninepoint Enhanced U.S. Banks HighShares ETF",
-   "exchange": "TSX",
-   "yahoo_symbol": "EBHI.TO",
-   "instruments": [
-    {
-     "name": "Ninepoint En US B HS",
-     "symbol": "EBHI"
-    }
-   ]
-  },
-  {
-   "symbol": "AGII",
-   "name": "REX AI Growth \u0026 Income ETF",
+   "symbol": "FBLLU",
+   "name": "Football Manager SPAC Inc. - Units",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "AGII"
+   "yahoo_symbol": "FBLLU"
   },
   {
-   "symbol": "AGXI",
-   "name": "Ace Green Holdings, Inc. - Common stock",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "AGXI"
-  },
-  {
-   "symbol": "CGII",
-   "name": "REX Crypto Growth \u0026 Income ETF",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "CGII"
-  },
-  {
-   "symbol": "ELRY",
-   "name": "Elroy Air, Inc. - Common Stock",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "ELRY"
-  },
-  {
-   "symbol": "ELRYW",
-   "name": "Elroy Air, Inc. - Warrant",
+   "symbol": "FDVS",
+   "name": "Foodverse Holding Limited - Class A Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "ELRYW"
+   "yahoo_symbol": "FDVS"
   },
   {
-   "symbol": "FII",
-   "name": "REX FANG \u0026 Innovation Growth \u0026 Income ETF",
+   "symbol": "PFDM",
+   "name": "Pathfinder Disciplined Midcap Equity ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "FII"
+   "yahoo_symbol": "PFDM"
   },
   {
-   "symbol": "NDII",
-   "name": "REX Nasdaq-100 Growth \u0026 Income ETF",
+   "symbol": "XPU",
+   "name": "KICK CPU Index ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "NDII"
+   "yahoo_symbol": "XPU"
   },
   {
-   "symbol": "NLST",
-   "name": "Netlist, Inc. - Common Stock",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "NLST"
-  },
-  {
-   "symbol": "RACV",
-   "name": "Research Alliance Corporation V - Ordinary Shares",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "RACV"
-  },
-  {
-   "symbol": "SUPA",
-   "name": "Superplanet, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "SUPA"
-  },
-  {
-   "symbol": "NG",
-   "name": "NovaGold Corp Voting Common Stock",
+   "symbol": "NTH",
+   "name": "Nth Cycle Holdings, Inc. Common Stock",
    "exchange": "NYSE",
-   "yahoo_symbol": "NG"
+   "yahoo_symbol": "NTH"
   },
   {
-   "symbol": "PBT",
-   "name": "PBT Land and Minerals, Inc. Class A Common Stock",
+   "symbol": "NTH.W",
+   "name": "Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
    "exchange": "NYSE",
-   "yahoo_symbol": "PBT"
+   "yahoo_symbol": "NTH.W"
   }
  ],
  "removed": [
   {
-   "symbol": "PIIIW",
-   "name": "P3 Health Partners Inc. - Warrant",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "PIIIW"
-  },
-  {
-   "symbol": "CINGW",
-   "name": "Cingulate Inc. - Warrants",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "CINGW"
-  },
-  {
-   "symbol": "IPXGU",
-   "name": "Inection Point Acquisition Corp. VII  - Unit",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "IPXGU"
-  },
-  {
-   "symbol": "BNT",
-   "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
+   "symbol": "GPMT",
+   "name": "Granite Point Mortgage Trust Inc. Common Stock",
    "exchange": "NYSE",
-   "yahoo_symbol": "BNT"
+   "yahoo_symbol": "GPMT"
   },
   {
-   "symbol": "XPLR",
-   "name": "Xplore Resources Corp.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "XPLR.V",
-   "instruments": [
-    {
-     "name": "Xplore Resources Corp.",
-     "symbol": "XPLR"
-    }
-   ]
-  },
-  {
-   "symbol": "IPXG",
-   "name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares",
+   "symbol": "CPHY",
+   "name": "F/m Compoundr High Yield Bond ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "IPXG"
+   "yahoo_symbol": "CPHY"
   },
   {
-   "symbol": "IPXGW",
-   "name": "Inection Point Acquisition Corp. VII  - Warrant",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "IPXGW"
+   "symbol": "SITC",
+   "name": "SITE Centers Corp. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "SITC"
   },
   {
-   "symbol": "SLE",
-   "name": "Super League Enterprise, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "SLE"
+   "symbol": "BBAI.W",
+   "name": "BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BBAI.W"
   },
   {
-   "symbol": "BZFDW",
-   "name": "BuzzFeed, Inc. - Warrant",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "BZFDW"
+   "symbol": "KCAC.U",
+   "name": "Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",
+   "exchange": "NYSE",
+   "yahoo_symbol": "KCAC.U"
   },
   {
-   "symbol": "BNT",
-   "name": "Brookfield Wealth Solutions Ltd.",
-   "exchange": "TSX",
-   "yahoo_symbol": "BNT.TO",
-   "instruments": [
-    {
-     "name": "Brookfld Wlth SolLtd",
-     "symbol": "BNT"
-    }
-   ]
-  },
-  {
-   "symbol": "TECH",
-   "name": "Bio-Techne Corp - Common Stock",
+   "symbol": "OXLCZ",
+   "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027",
    "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "TECH"
+   "yahoo_symbol": "OXLCZ"
+  },
+  {
+   "symbol": "GPMT$A",
+   "name": "Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "GPMT$A"
+  },
+  {
+   "symbol": "NG",
+   "name": "NovaGold Resources Inc.",
+   "exchange": "TSX",
+   "yahoo_symbol": "NG.TO",
+   "instruments": [
+    {
+     "name": "NovaGold Resources J",
+     "symbol": "NG"
+    }
+   ]
+  },
+  {
+   "symbol": "CCHH",
+   "name": "CCH Holdings Ltd - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CCHH"
+  },
+  {
+   "symbol": "KCAC.W",
+   "name": "Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
+   "exchange": "NYSE",
+   "yahoo_symbol": "KCAC.W"
+  },
+  {
+   "symbol": "KCA.U",
+   "name": "Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",
+   "exchange": "NYSE",
+   "yahoo_symbol": "KCA.U"
   }
  ]
 }
