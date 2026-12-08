@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-08",
  "data": [
   {
    "symbol": "ONE",
@@ -11726,10 +11726,6 @@
     {
      "name": "Palisades Goldcorp Ltd. ",
      "symbol": "PALI"
-    },
-    {
-     "name": "Palisades Goldcorp Ltd wt 06Dec2026",
-     "symbol": "PALI.WT"
     }
    ]
   },
@@ -18370,18 +18366,6 @@
     {
      "name": "Atex Resources Inc",
      "symbol": "ATX"
-    }
-   ]
-  },
-  {
-   "symbol": "ATH",
-   "name": "Athabasca Oil Corporation",
-   "exchange": "TSX",
-   "yahoo_symbol": "ATH.TO",
-   "instruments": [
-    {
-     "name": "Athabasca Oil Corp",
-     "symbol": "ATH"
     }
    ]
   },
@@ -59184,7 +59168,7 @@
   {
    "symbol": "FBLLU",
    "name": "Football Manager SPAC Inc. - Units",
-   "exchange": "NASDAQ Global MarketSM",
+   "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "FBLLU"
   },
   {
@@ -60524,12 +60508,6 @@
    "name": "First Trust BuyWrite Income ETF",
    "exchange": "NASDAQ Global MarketSM",
    "yahoo_symbol": "FTHI"
-  },
-  {
-   "symbol": "FTHM",
-   "name": "Fathom Holdings Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "FTHM"
   },
   {
    "symbol": "FTLF",
@@ -70763,7 +70741,7 @@
   },
   {
    "symbol": "OPRA",
-   "name": "Opera Limited - American Depositary Shares",
+   "name": "Opera Limited - Ordinary Shares",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "OPRA"
   },
@@ -77938,12 +77916,6 @@
    "yahoo_symbol": "TGHL"
   },
   {
-   "symbol": "TGL",
-   "name": "Treasure Global Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "TGL"
-  },
-  {
    "symbol": "TGRZ",
    "name": "China AI Tigers LLM ETF",
    "exchange": "NASDAQ Global MarketSM",
@@ -78782,6 +78754,12 @@
    "name": "Tower Semiconductor Ltd. - Ordinary Shares",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "TSEM"
+  },
+  {
+   "symbol": "TSGB",
+   "name": "Treasure Global Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "TSGB"
   },
   {
    "symbol": "TSHA",
@@ -82802,42 +82780,6 @@
    "name": "AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "AHRT$A"
-  },
-  {
-   "symbol": "AHT",
-   "name": "Ashford Hospitality Trust Inc Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "AHT"
-  },
-  {
-   "symbol": "AHT$D",
-   "name": "Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "AHT$D"
-  },
-  {
-   "symbol": "AHT$F",
-   "name": "Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "AHT$F"
-  },
-  {
-   "symbol": "AHT$G",
-   "name": "Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "AHT$G"
-  },
-  {
-   "symbol": "AHT$H",
-   "name": "Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "AHT$H"
-  },
-  {
-   "symbol": "AHT$I",
-   "name": "Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "AHT$I"
   },
   {
    "symbol": "AI",
@@ -91409,7 +91351,7 @@
   },
   {
    "symbol": "JGH",
-   "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest",
+   "name": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest",
    "exchange": "NYSE",
    "yahoo_symbol": "JGH"
   },
@@ -93610,12 +93552,6 @@
    "yahoo_symbol": "MYN"
   },
   {
-   "symbol": "MYND",
-   "name": "Mynd.ai, Inc. American Depositary Shares",
-   "exchange": "NYSE MKT",
-   "yahoo_symbol": "MYND"
-  },
-  {
    "symbol": "MYO",
    "name": "Myomo Inc. Common Stock",
    "exchange": "NYSE MKT",
@@ -93653,7 +93589,7 @@
   },
   {
    "symbol": "NAD",
-   "name": "Nuveen Quality Municipal Income Fund Common Stock",
+   "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
    "exchange": "NYSE",
    "yahoo_symbol": "NAD"
   },
@@ -93791,7 +93727,7 @@
   },
   {
    "symbol": "NEA",
-   "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01",
+   "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest",
    "exchange": "NYSE",
    "yahoo_symbol": "NEA"
   },
@@ -94079,7 +94015,7 @@
   },
   {
    "symbol": "NMI",
-   "name": "Nuveen Municipal Income Fund, Inc. Common Stock",
+   "name": "Nuveen Municipal High Income Fund, Inc. Common Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "NMI"
   },
@@ -94205,7 +94141,7 @@
   },
   {
    "symbol": "NPCT",
-   "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest",
+   "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest",
    "exchange": "NYSE",
    "yahoo_symbol": "NPCT"
   },
