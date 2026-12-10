@@ -133,7 +133,6 @@ ASTN.P,Auston Capital Corp.,TSXV,ASTN.P.V,Auston Capital Corp.,ASTN.P
 AGLD,Austral Gold Limited,TSXV,AGLD.V,Austral Gold Limited,AGLD
 XX,Avante Corp.,TSXV,XX.V,Avante Corp.,XX
 AVN,Avanti Helium Corp.,TSXV,AVN.V,Avanti Helium Corp.,AVN
-AVR,Avaron Mining Corp.,TSXV,AVR.V,Avaron Mining Corp.,AVR
 AVTC,Aventus Capital Inc.,TSXV,AVTC.V,Aventus Capital Inc.,AVTC
 AVG,Avidian Gold Corp.,TSXV,AVG.V,Avidian Gold Corp.,AVG
 AVCR,Avricore Health Inc.,TSXV,AVCR.V,Avricore Health Inc.,AVCR
@@ -306,7 +305,6 @@ COLL.P,Collingwood Resources Corp.,TSXV,COLL.P.V,Collingwood Resources Corp.,COL
 CAD,Colonial Coal International Corp.,TSXV,CAD.V,Colonial Coal International Corp,CAD
 CLUS,Colossus Resources Corp.,TSXV,CLUS.V,Colossus Resources Corp.,CLUS
 TIE,Coloured Ties Capital Inc.,TSXV,TIE.V,Coloured Ties Capital Inc.,TIE
-COLT,Colt Silver Corp.,TSXV,COLT.V,Colt Silver Corp.,COLT
 CMU,Comet Industries Ltd.,TSXV,CMU.V,Comet Industries Ltd.,CMU
 CLIC,Comet Lithium Corporation,TSXV,CLIC.V,Comet Lithium Corporation,CLIC
 CVB,Compass Gold Corporation,TSXV,CVB.V,Compass Gold Corporation,CVB
@@ -2420,7 +2418,7 @@ AGGX,Global X Canadian Universe Bond Index ETF,TSX,AGGX.TO,Glbl X Cdn Uni BD In,
 HSAV,Global X Cash Maximizer Corporate Class ETF,TSX,HSAV.TO,GblX CshMaxShare Cls,HSAV
 CHQQ,Global X China Hang Seng TECH Index ETF,TSX,CHQQ.TO,GlbX ChnHangSnTechIn,CHQQ
 HCON,Global X Conservative Asset Allocation ETF,TSX,HCON.TO,GblX Cosv Ast Aloc E,HCON
-COPX,Global X Copper Miners Index ETF,TSX,COPX.TO,GblX Copper Min Ind,COPX
+COPX,Global X Copper Miners Index ETF,TSX,COPX.TO,GblX Copper Min Ind,COPX,Global X Cop Min I U,COPX.U
 CPCC,Global X Copper Producer Equity Covered Call ETF,TSX,CPCC.TO,Glbl X Cop Pro E CC,CPCC
 HUC,Global X Crude Oil ETF,TSX,HUC.TO,Glbl X CrudOil ETF,HUC
 SHLD,Global X Defence Tech Index ETF,TSX,SHLD.TO,Global X Def Tech Id,SHLD
@@ -2506,7 +2504,7 @@ TSLP,Global X Tesla PowerStock ETF,TSX,TSLP.TO,Glbl X Tesla PwrStok,TSLP
 TOKN,Global X Tokenization Ecosystem Index ETF,TSX,TOKN.TO,GlblX TkzEco Idx ETF,TOKN
 PAVE,Global X U.S. Infrastructure Development Index ETF,TSX,PAVE.TO,Glbl X US Infr Dev C,PAVE,Glbl X US Infr Dev U,PAVE.U
 URCC,Global X Uranium Covered Call ETF,TSX,URCC.TO,Glbl X Uranium CC E,URCC
-URA,Global X Uranium Index ETF,TSX,URA.TO,GblX Uranium Inx E A,URA
+URA,Global X Uranium Index ETF,TSX,URA.TO,GblX Uranium Inx E A,URA,Global X Uran Ind U,URA.U
 HTB,Global X US 7-10 Year Treasury Bond Index Corporate Class ETF,TSX,HTB.TO,GblX US7-10TreasBd,HTB,GblX US7-10TreaBdUS,HTB.U
 DLR,Global X US Dollar Currency ETF,TSX,DLR.TO,GblX US$ Cur A Un E,DLR,GblX US$Cur A USF E,DLR.U
 HULC,Global X US Large Cap Index Corporate Class ETF,TSX,HULC.TO,GblX US LrgCapIdx CI,HULC,GblX LrgCapIdx CI US,HULC.U
@@ -4236,9 +4234,6 @@ ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ Global Select MarketSM,
 ASMU,Direxion Daily ASML Bull 2X ETF,NASDAQ Global MarketSM,ASMU
 ASND,Ascendis Pharma A/S - Ordinary Share,NASDAQ Global Select MarketSM,ASND
 ASO,"Academy Sports and Outdoors, Inc. - Common Stock",NASDAQ Global Select MarketSM,ASO
-ASPC,A SPAC III Acquisition Corp. - Class A Ordinary Shares,NASDAQ Capital Market,ASPC
-ASPCR,A SPAC III Acquisition Corp. - Right,NASDAQ Capital Market,ASPCR
-ASPCU,A SPAC III Acquisition Corp. - Unit,NASDAQ Capital Market,ASPCU
 ASPE,"Aspen Neuroscience, Inc. - Common Stock",NASDAQ Global Select MarketSM,ASPE
 ASPI,ASP Isotopes Inc. - Common Stock,NASDAQ Capital Market,ASPI
 ASPS,Altisource Portfolio Solutions S.A. - Common Stock,NASDAQ Global Select MarketSM,ASPS
@@ -4449,6 +4444,8 @@ BGMS,"Bio Green Med Solution, Inc. - Common Stock",NASDAQ Capital Market,BGMS
 BGRN,iShares USD Green Bond ETF,NASDAQ Global MarketSM,BGRN
 BGRO,iShares Large Cap Growth Active ETF,NASDAQ Global MarketSM,BGRO
 BGUS,Baillie Gifford U.S. Equity Growth ETF,NASDAQ Global MarketSM,BGUS
+BHAI,BHAV Acquisition Corp II - Class A Ordinary Shares,NASDAQ Global MarketSM,BHAI
+BHAIR,BHAV Acquisition Corp II - Rights,NASDAQ Global MarketSM,BHAIR
 BHAIU,BHAV Acquisition Corp II - Units,NASDAQ Global MarketSM,BHAIU
 BHAV,BHAV Acquisition Corp - Class A Ordinary Shares,NASDAQ Global MarketSM,BHAV
 BHAVR,BHAV Acquisition Corp - Rights,NASDAQ Global MarketSM,BHAVR
@@ -4505,7 +4502,7 @@ BLKB,"Blackbaud, Inc. - Common Stock",NASDAQ Global Select MarketSM,BLKB
 BLLN,"BillionToOne, Inc. - Class A common stock",NASDAQ Global Select MarketSM,BLLN
 BLMN,"Bloomin' Brands, Inc. - Common Stock",NASDAQ Global Select MarketSM,BLMN
 BLNE,"Beeline Holdings, Inc. - Common Stock",NASDAQ Capital Market,BLNE
-BLNK,Blink Charging Co. - Common Stock,NASDAQ Capital Market,BLNK
+BLNK,Blink Energy Co. - Common Stock,NASDAQ Capital Market,BLNK
 BLRK,Bluerock Acquisition Corp. - Class A Ordinary Shares,NASDAQ Global MarketSM,BLRK
 BLRKU,Bluerock Acquisition Corp. - Units,NASDAQ Global MarketSM,BLRKU
 BLRKW,Bluerock Acquisition Corp. - Warrants,NASDAQ Global MarketSM,BLRKW
@@ -4706,6 +4703,7 @@ CADL,"Candel Therapeutics, Inc. - Common Stock",NASDAQ Global MarketSM,CADL
 CAE,CAE Inc - Common Shares,NASDAQ Global Select MarketSM,CAE
 CAES,"Cantor Equity Partners VII, Inc. - Class A Ordinary Shares",NASDAQ Global MarketSM,CAES
 CAFG,Pacer US Small Cap Cash Cows Growth Leaders ETF,NASDAQ Global MarketSM,CAFG
+CAGQ,Calamos Nasdaq Autocallable Growth ETF,NASDAQ Global MarketSM,CAGQ
 CAI,"Caris Life Sciences, Inc. - Common Stock",NASDAQ Global Select MarketSM,CAI
 CAII,Collective Acquisition Corp. II - Class A Ordinary Shares,NASDAQ Global MarketSM,CAII
 CAIIU,Collective Acquisition Corp. II - Units,NASDAQ Global MarketSM,CAIIU
@@ -4778,6 +4776,7 @@ CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,NASDAQ Global M
 CCIIU,Cohen Circle Acquisition Corp. II - Unit,NASDAQ Global MarketSM,CCIIU
 CCIIW,Cohen Circle Acquisition Corp. II - Warrant,NASDAQ Global MarketSM,CCIIW
 CCLD,"CareCloud, Inc. - Common Stock",NASDAQ Global MarketSM,CCLD
+CCLO,Carbon Collective Long Horizon Core Equity ETF,NASDAQ Global MarketSM,CCLO
 CCML,Roundhill MLCC & Electronic Components ETF,NASDAQ Global MarketSM,CCML
 CCNE,CNB Financial Corporation - Common Stock,NASDAQ Global Select MarketSM,CCNE
 CCNEP,"CNB Financial Corporation - Depositary shares, each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed- Rate Non-Cumulative Perpetual Preferred Stock",NASDAQ Global Select MarketSM,CCNEP
@@ -6479,7 +6478,6 @@ JAGX,"Jaguar Health, Inc. - Common Stock",NASDAQ Capital Market,JAGX
 JAKK,"JAKKS Pacific, Inc. - Common Stock",NASDAQ Global Select MarketSM,JAKK
 JANX,"Janux Therapeutics, Inc. - Common Stock",NASDAQ Global MarketSM,JANX
 JAPN,Horizon Kinetics Japan Owner Operator ETF,NASDAQ Global MarketSM,JAPN
-JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ Global MarketSM,JATT
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ Global Select MarketSM,JAZZ
 JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",NASDAQ Global Select MarketSM,JBHT
 JBIO,"Jade Biosciences, Inc. - Common Stock",NASDAQ Capital Market,JBIO
@@ -6631,7 +6629,6 @@ KYMR,"Kymera Therapeutics, Inc. - Common Stock",NASDAQ Global MarketSM,KYMR
 KYNB,"Kyntra Bio, Inc. - Common Stock",NASDAQ Global Select MarketSM,KYNB
 KYTX,"Kyverna Therapeutics, Inc. - Common Stock",NASDAQ Global Select MarketSM,KYTX
 KZIA,Kazia Therapeutics Limited - American Depositary Shares,NASDAQ Capital Market,KZIA
-LAB,Standard BioTools Inc. - Common Stock,NASDAQ Global Select MarketSM,LAB
 LABT,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,NASDAQ Capital Market,LABT
 LAES,SEALSQ Corp - Ordinary Shares,NASDAQ Global Select MarketSM,LAES
 LAFA,LaFayette Acquisition Corp. - Ordinary Share,NASDAQ Global MarketSM,LAFA
@@ -8711,6 +8708,7 @@ TLSA,Tiziana Life Sciences Ltd - Common Shares,NASDAQ Capital Market,TLSA
 TLSI,"TriSalus Life Sciences, Inc. - Common Stock",NASDAQ Global MarketSM,TLSI
 TLSIW,"TriSalus Life Sciences, Inc. - Warrant",NASDAQ Global MarketSM,TLSIW
 TLT,iShares 20+ Year Treasury Bond ETF,NASDAQ Global MarketSM,TLT
+TLWR,Talawar Tx Inc. - Common stock,NASDAQ Capital Market,TLWR
 TLX,Telix Pharmaceuticals Limited - American Depositary Shares,NASDAQ Global Select MarketSM,TLX
 TMB,Thornburg Multi Sector Bond ETF,NASDAQ Global MarketSM,TMB
 TMC,TMC the metals company Inc. - Common Stock,NASDAQ Global Select MarketSM,TMC
@@ -8768,6 +8766,7 @@ TRGSU,TRG Latin America Acquisitions Corp. - Units,NASDAQ Global MarketSM,TRGSU
 TRI,Thomson Reuters Corp - Common Shares,NASDAQ Global Select MarketSM,TRI
 TRIB,Trinity Biotech plc - American Depositary Shares,NASDAQ Global Select MarketSM,TRIB
 TRIP,"TripAdvisor, Inc. - Common Stock",NASDAQ Global Select MarketSM,TRIP
+TRLN,"Treeline Biosciences, Inc.  - Common Stock",NASDAQ Global Select MarketSM,TRLN
 TRMB,Trimble Inc. - Common Stock,NASDAQ Global Select MarketSM,TRMB
 TRMD,TORM plc - Class A Common Stock,NASDAQ Global Select MarketSM,TRMD
 TRMK,Trustmark Corporation - Common Stock,NASDAQ Global Select MarketSM,TRMK

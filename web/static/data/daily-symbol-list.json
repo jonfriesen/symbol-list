@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "data": [
   {
    "symbol": "ONE",
@@ -1610,18 +1610,6 @@
     {
      "name": "Avanti Helium Corp.",
      "symbol": "AVN"
-    }
-   ]
-  },
-  {
-   "symbol": "AVR",
-   "name": "Avaron Mining Corp.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "AVR.V",
-   "instruments": [
-    {
-     "name": "Avaron Mining Corp.",
-     "symbol": "AVR"
     }
    ]
   },
@@ -3694,18 +3682,6 @@
     {
      "name": "Coloured Ties Capital Inc.",
      "symbol": "TIE"
-    }
-   ]
-  },
-  {
-   "symbol": "COLT",
-   "name": "Colt Silver Corp.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "COLT.V",
-   "instruments": [
-    {
-     "name": "Colt Silver Corp.",
-     "symbol": "COLT"
     }
    ]
   },
@@ -30926,6 +30902,10 @@
     {
      "name": "GblX Copper Min Ind",
      "symbol": "COPX"
+    },
+    {
+     "name": "Global X Cop Min I U",
+     "symbol": "COPX.U"
     }
    ]
   },
@@ -32026,6 +32006,10 @@
     {
      "name": "GblX Uranium Inx E A",
      "symbol": "URA"
+    },
+    {
+     "name": "Global X Uran Ind U",
+     "symbol": "URA.U"
     }
    ]
   },
@@ -51330,24 +51314,6 @@
    "yahoo_symbol": "ASO"
   },
   {
-   "symbol": "ASPC",
-   "name": "A SPAC III Acquisition Corp. - Class A Ordinary Shares",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "ASPC"
-  },
-  {
-   "symbol": "ASPCR",
-   "name": "A SPAC III Acquisition Corp. - Right",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "ASPCR"
-  },
-  {
-   "symbol": "ASPCU",
-   "name": "A SPAC III Acquisition Corp. - Unit",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "ASPCU"
-  },
-  {
    "symbol": "ASPE",
    "name": "Aspen Neuroscience, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -52608,6 +52574,18 @@
    "yahoo_symbol": "BGUS"
   },
   {
+   "symbol": "BHAI",
+   "name": "BHAV Acquisition Corp II - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BHAI"
+  },
+  {
+   "symbol": "BHAIR",
+   "name": "BHAV Acquisition Corp II - Rights",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BHAIR"
+  },
+  {
    "symbol": "BHAIU",
    "name": "BHAV Acquisition Corp II - Units",
    "exchange": "NASDAQ Global MarketSM",
@@ -52945,7 +52923,7 @@
   },
   {
    "symbol": "BLNK",
-   "name": "Blink Charging Co. - Common Stock",
+   "name": "Blink Energy Co. - Common Stock",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "BLNK"
   },
@@ -54150,6 +54128,12 @@
    "yahoo_symbol": "CAFG"
   },
   {
+   "symbol": "CAGQ",
+   "name": "Calamos Nasdaq Autocallable Growth ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CAGQ"
+  },
+  {
    "symbol": "CAI",
    "name": "Caris Life Sciences, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -54580,6 +54564,12 @@
    "name": "CareCloud, Inc. - Common Stock",
    "exchange": "NASDAQ Global MarketSM",
    "yahoo_symbol": "CCLD"
+  },
+  {
+   "symbol": "CCLO",
+   "name": "Carbon Collective Long Horizon Core Equity ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CCLO"
   },
   {
    "symbol": "CCML",
@@ -64788,12 +64778,6 @@
    "yahoo_symbol": "JAPN"
   },
   {
-   "symbol": "JATT",
-   "name": "JATT II Acquisition Corp - Ordinary Shares",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "JATT"
-  },
-  {
    "symbol": "JAZZ",
    "name": "Jazz Pharmaceuticals plc - Ordinary Shares",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -65698,12 +65682,6 @@
    "name": "Kazia Therapeutics Limited - American Depositary Shares",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "KZIA"
-  },
-  {
-   "symbol": "LAB",
-   "name": "Standard BioTools Inc. - Common Stock",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "LAB"
   },
   {
    "symbol": "LABT",
@@ -78180,6 +78158,12 @@
    "yahoo_symbol": "TLT"
   },
   {
+   "symbol": "TLWR",
+   "name": "Talawar Tx Inc. - Common stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "TLWR"
+  },
+  {
    "symbol": "TLX",
    "name": "Telix Pharmaceuticals Limited - American Depositary Shares",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -78520,6 +78504,12 @@
    "name": "TripAdvisor, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "TRIP"
+  },
+  {
+   "symbol": "TRLN",
+   "name": "Treeline Biosciences, Inc.  - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "TRLN"
   },
   {
    "symbol": "TRMB",
