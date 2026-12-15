@@ -1,180 +1,280 @@
 {
  "added": [
   {
-   "symbol": "NSR",
-   "name": "North Shield Minerals Ltd.",
+   "symbol": "AZSC",
+   "name": "Arizona Standard Copper Inc",
    "exchange": "TSXV",
-   "yahoo_symbol": "NSR.V",
+   "yahoo_symbol": "AZSC.V",
    "instruments": [
     {
-     "name": "North Shield Minerals Ltd.",
-     "symbol": "NSR"
+     "name": "Arizona Standard Copper Inc.",
+     "symbol": "AZSC"
     }
    ]
   },
   {
-   "symbol": "ACOR",
-   "name": "Allspring Large Cap Core Fund",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "ACOR"
+   "symbol": "WPR",
+   "name": "CANPR Technology LTD.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "WPR.V",
+   "instruments": [
+    {
+     "name": "CANPR Technology Ltd.",
+     "symbol": "WPR"
+    }
+   ]
   },
   {
-   "symbol": "ACTU",
-   "name": "Actuate Therapeutics, Inc. - Common stock",
+   "symbol": "AASE",
+   "name": "Agassi Sports Entertainment Corp. - Common stock",
    "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "ACTU"
+   "yahoo_symbol": "AASE"
   },
   {
-   "symbol": "AOMC",
-   "name": "American Ocean Minerals Corporation - Common Stock",
+   "symbol": "AVRX",
+   "name": "Avere Therapeutics, Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "AVRX"
+  },
+  {
+   "symbol": "BSML",
+   "name": "BNY Mellon Small Cap ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BSML"
+  },
+  {
+   "symbol": "DIRT",
+   "name": "Northern Trust Rare Earth \u0026 Critical Metals ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "DIRT"
+  },
+  {
+   "symbol": "FBLL",
+   "name": "Football Manager SPAC Inc. - Class A ordinary shares",
    "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "AOMC"
+   "yahoo_symbol": "FBLL"
   },
   {
-   "symbol": "APLG",
-   "name": "Allspring Premier Large Company Growth Fund",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "APLG"
-  },
-  {
-   "symbol": "BWEM",
-   "name": "Brickworks Extended Market ETF",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "BWEM"
-  },
-  {
-   "symbol": "DRTG",
-   "name": "WisdomTree Structured Gold Fund",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "DRTG"
-  },
-  {
-   "symbol": "DRTU",
-   "name": "WisdomTree Unconstrained Defined Outcome Fund",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "DRTU"
-  },
-  {
-   "symbol": "DRTW",
-   "name": "WisdomTree U.S. Core Defined Outcome Fund",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "DRTW"
-  },
-  {
-   "symbol": "GVAI",
-   "name": "Goodvision AI Holding Limited - Class A Ordinary shares",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "GVAI"
-  },
-  {
-   "symbol": "HWHY",
-   "name": "Hotchkis \u0026 Wiley High Yield Fund",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "HWHY"
-  },
-  {
-   "symbol": "NACB",
-   "name": "National Capital Bancorp, Inc. - Common Stock",
+   "symbol": "FBLLW",
+   "name": "Football Manager SPAC Inc. - Warrants",
    "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "NACB"
+   "yahoo_symbol": "FBLLW"
+  },
+  {
+   "symbol": "FMND",
+   "name": "Formind Group Inc. - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "FMND"
+  },
+  {
+   "symbol": "GWTT",
+   "name": "Northern Trust US Gigawatt ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "GWTT"
+  },
+  {
+   "symbol": "SLTE",
+   "name": "Slate Medicines, Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "SLTE"
   }
  ],
  "removed": [
   {
-   "symbol": "ALISU",
-   "name": "Calisa Acquisition Corp - Units",
+   "symbol": "FIYY",
+   "name": "GraniteShares YieldBOOST 20Y Treasuries ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "ALISU"
+   "yahoo_symbol": "FIYY"
   },
   {
-   "symbol": "ACTU",
-   "name": "Actuate Therapeutics, Inc. - Common stock",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "ACTU"
-  },
-  {
-   "symbol": "ALIS",
-   "name": "Calisa Acquisition Corp - Ordinary shares",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "ALIS"
-  },
-  {
-   "symbol": "CPL",
-   "name": "Copper Lake Resources Ltd.",
+   "symbol": "BRO",
+   "name": "Barksdale Resources Corp.",
    "exchange": "TSXV",
-   "yahoo_symbol": "CPL.V",
+   "yahoo_symbol": "BRO.V",
    "instruments": [
     {
-     "name": "Copper Lake Resources Ltd.",
-     "symbol": "CPL"
+     "name": "Barksdale Resources Corp.",
+     "symbol": "BRO"
     }
    ]
   },
   {
-   "symbol": "ALISR",
-   "name": "Calisa Acquisition Corp - Right",
+   "symbol": "CWY",
+   "name": "GraniteShares YieldBOOST CRWV ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "ALISR"
+   "yahoo_symbol": "CWY"
   },
   {
-   "symbol": "HL$B",
-   "name": "Hecla Mining Company Preferred Stock",
+   "symbol": "JACS",
+   "name": "Jackson Acquisition Company II Class A Ordinary Shares",
    "exchange": "NYSE",
-   "yahoo_symbol": "HL$B"
+   "yahoo_symbol": "JACS"
   },
   {
-   "symbol": "DSX.W",
-   "name": "Diana Shipping inc. Warrants",
+   "symbol": "TMYY",
+   "name": "GraniteShares YieldBOOST TSM ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "TMYY"
+  },
+  {
+   "symbol": "WHFCL",
+   "name": "WhiteHorse Finance, Inc. - 7.875% Notes due 2028",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "WHFCL"
+  },
+  {
+   "symbol": "MIR",
+   "name": "MedMira Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "MIR.V",
+   "instruments": [
+    {
+     "name": "MedMira Inc.",
+     "symbol": "MIR"
+    }
+   ]
+  },
+  {
+   "symbol": "KEY$I",
+   "name": "KeyCorp Depositary Shares Each Representing a 1/40th Ownership Interest in a Share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock, Series E",
    "exchange": "NYSE",
-   "yahoo_symbol": "DSX.W"
+   "yahoo_symbol": "KEY$I"
   },
   {
-   "symbol": "MYMF",
-   "name": "State Street My2026 Municipal Bond ETF",
+   "symbol": "SNUS$H",
+   "name": "Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H",
+   "exchange": "NYSE",
+   "yahoo_symbol": "SNUS$H"
+  },
+  {
+   "symbol": "TMSWW",
+   "name": "Teamshares Inc. - Warrants",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "TMSWW"
+  },
+  {
+   "symbol": "STEM",
+   "name": "Stem, Inc. Class A Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "STEM"
+  },
+  {
+   "symbol": "FULC",
+   "name": "Fulcrum Therapeutics, Inc. - Common Stock",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "MYMF"
+   "yahoo_symbol": "FULC"
   },
   {
-   "symbol": "TGHL",
-   "name": "The GrowHub Limited - Class A Ordinary Shares",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "TGHL"
-  },
-  {
-   "symbol": "OMEX",
-   "name": "Odyssey Marine Exploration, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "OMEX"
-  },
-  {
-   "symbol": "RPID",
-   "name": "Rapid Micro Biosystems, Inc. - Class A Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "RPID"
-  },
-  {
-   "symbol": "MYCF",
-   "name": "State Street My2026 Corporate Bond ETF",
+   "symbol": "MTYY",
+   "name": "GraniteShares YieldBOOST MSTR ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "MYCF"
+   "yahoo_symbol": "MTYY"
   },
   {
-   "symbol": "BURU",
-   "name": "Nuburu, Inc. Common Stock",
-   "exchange": "NYSE MKT",
-   "yahoo_symbol": "BURU"
+   "symbol": "OGN",
+   "name": "Organon \u0026 Co. Common Stock ",
+   "exchange": "NYSE",
+   "yahoo_symbol": "OGN"
   },
   {
-   "symbol": "INV",
-   "name": "Innventure, Inc. - Common Stock",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "INV"
-  },
-  {
-   "symbol": "REFR",
-   "name": "Research Frontiers Incorporated - Common Stock",
+   "symbol": "DRMA",
+   "name": "Dermata Therapeutics, Inc. - Common Stock",
    "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "REFR"
+   "yahoo_symbol": "DRMA"
+  },
+  {
+   "symbol": "XEY",
+   "name": "GraniteShares YieldBOOST Ether ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "XEY"
+  },
+  {
+   "symbol": "NXTC",
+   "name": "NextCure, Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "NXTC"
+  },
+  {
+   "symbol": "HQGO",
+   "name": "Hartford US Quality Growth ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "HQGO"
+  },
+  {
+   "symbol": "FBYY",
+   "name": "GraniteShares YieldBOOST META ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "FBYY"
+  },
+  {
+   "symbol": "YBTY",
+   "name": "GraniteShares YieldBoost TopYielders ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "YBTY"
+  },
+  {
+   "symbol": "YBST",
+   "name": "GraniteShares YieldBoost Single Stock Universe ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "YBST"
+  },
+  {
+   "symbol": "HMYY",
+   "name": "GraniteShares YieldBoost HIMS ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "HMYY"
+  },
+  {
+   "symbol": "TECY",
+   "name": "GraniteShares YieldBOOST Technology ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "TECY"
+  },
+  {
+   "symbol": "JACS.U",
+   "name": "Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share",
+   "exchange": "NYSE",
+   "yahoo_symbol": "JACS.U"
+  },
+  {
+   "symbol": "JACS.R",
+   "name": "Jackson Acquisition Company II Rights, each right to acquire one-tenth (1/10) of one Class A ordinary share",
+   "exchange": "NYSE",
+   "yahoo_symbol": "JACS.R"
+  },
+  {
+   "symbol": "RYET",
+   "name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "RYET"
+  },
+  {
+   "symbol": "FINY",
+   "name": "GraniteShares YieldBOOST Financials ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "FINY"
+  },
+  {
+   "symbol": "BBYY",
+   "name": "GraniteShares YieldBOOST BABA ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BBYY"
+  },
+  {
+   "symbol": "ORC.A",
+   "name": "Orca Energy Group Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "ORC.A.V",
+   "instruments": [
+    {
+     "name": "Orca Energy Group Inc. ser A",
+     "symbol": "ORC.A"
+    },
+    {
+     "name": "Orca Energy Group Inc. ser B",
+     "symbol": "ORC.B"
+    }
+   ]
   }
  ]
 }
