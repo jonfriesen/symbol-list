@@ -337,6 +337,7 @@ CRE,Critical Elements Lithium Corporation,TSXV,CRE.V,Critical Elements Lithium C
 CRG,Crossroads Gold Corp.,TSXV,CRG.V,Crossroads Gold Corp.,CRG
 CSTR,Cryptostar Corp.,TSXV,CSTR.V,Cryptostar Corp.,CSTR
 CLCO,Culico Metals Inc.,TSXV,CLCO.V,Culico Metals Inc.,CLCO
+WATR,Current Water Technologies Inc.,TSXV,WATR.V,Current Water Technologies Inc.,WATR
 CVW,CVW Sustainable Royalties Inc.,TSXV,CVW.V,CVW Sustainable Royalties Inc.,CVW
 CYBE,"CyberCatch Holdings, Inc.",TSXV,CYBE.V,"CyberCatch Holdings, Inc.",CYBE
 CYM,Cymat Technologies Ltd.,TSXV,CYM.V,Cymat Technologies Ltd.,CYM
@@ -501,7 +502,6 @@ FTUR,Future Fuels Inc.,TSXV,FTUR.V,Future Fuels Inc.,FTUR
 LITT,Futuregen Industries Corp.,TSXV,LITT.V,Futuregen Industries Corp.,LITT
 GBU,Gabriel Resources Ltd.,TSXV,GBU.V,Gabriel Resources Ltd.,GBU
 GGAU,Galactic Gold Corp.,TSXV,GGAU.V,Galactic Gold Corp.,GGAU
-GAL,Galantas Gold Corporation,TSXV,GAL.V,Galantas Gold Corporation,GAL
 GGO,Galleon Gold Corp.,TSXV,GGO.V,Galleon Gold Corp.,GGO
 GRI,Galore Resources Inc.,TSXV,GRI.V,Galore Resources Inc,GRI
 GWM,Galway Metals Inc.,TSXV,GWM.V,Galway Metals Inc.,GWM
@@ -758,7 +758,6 @@ LTC,Lotus Creek Exploration Inc.,TSXV,LTC.V,Lotus Creek Exploration Inc.,LTC
 LQWD,LQWD Technologies Corp.,TSXV,LQWD.V,LQWD Technologies Corp.,LQWD
 LSL,LSL Pharma Group Inc.,TSXV,LSL.V,LSL Pharma Group Inc.,LSL
 LUCA,Luca Mining Corp.,TSXV,LUCA.V,Luca Mining Corp.,LUCA
-LKY,Lucky Minerals Inc.,TSXV,LKY.V,Lucky Minerals Inc.,LKY
 LUKA.P,Luka Capital Corp.,TSXV,LUKA.P.V,Luka Capital Corp.,LUKA.P
 LMN,Lumine Group Inc.,TSXV,LMN.V,Lumine Group Inc.,LMN
 LUNX,Lunex Metals Corp.,TSXV,LUNX.V,Lunex Metals Corp.,LUNX
@@ -1237,6 +1236,7 @@ TECT,Tectonic Metals Inc.,TSXV,TECT.V,Tectonic Metals Inc.,TECT
 TELO,Telo Genomics Corp.,TSXV,TELO.V,Telo Genomics Corp.,TELO
 TNX,TenX Protocols Inc.,TSXV,TNX.V,TenX Protocols Inc.,TNX
 TRR,Terra Rossa Gold Ltd.,TSXV,TRR.V,Terra Rossa Gold Ltd.,TRR
+TKZ,Terravik Metals Corp.,TSXV,TKZ.V,Terravik Metals Corp.,TKZ
 TES,Tesoro Minerals Corp.,TSXV,TES.V,Tesoro Minerals Corp.,TES
 TPL,Tethys Petroleum Limited,TSXV,TPL.V,Tethys Petroleum Limited,TPL
 TUO,Teuton Resources Corp.,TSXV,TUO.V,Teuton Resources Corp,TUO
@@ -2364,6 +2364,7 @@ FEC,Frontera Energy Corporation,TSX,FEC.TO,Frontera Energy Corp,FEC
 FURY,Fury Gold Mines Limited,TSX,FURY.TO,Fury Gld Mines Ltd J,FURY
 FMR,Future Mineral Resources Inc.,TSX,FMR.TO,Future Mnrl Res Inc,FMR
 GMIN,G Mining Ventures Corp.,TSX,GMIN.TO,G Mining Ventures J,GMIN
+GAL,Galantas Gold Corporation,TSX,GAL.TO,Galantas Gold Corp,GAL
 GAU,Galiano Gold Inc.,TSX,GAU.TO,Galiano Gold Inc. J,GAU
 GE,GE Aerospace CDR (CAD Hedged),TSX,GE.TO,GE Aerospace CDR Hgd,GE
 GEV,GE Vernova CDR (CAD Hedged),TSX,GEV.TO,GE Vernova CDR Hgd,GEV
@@ -7860,9 +7861,9 @@ CAMT,Camtek Ltd. - Ordinary Shares,NASDAQ Global MarketSM,CAMT
 CAN,Canaan Inc. - American Depositary Shares,NASDAQ Capital Market,CAN
 CANC,Tema Oncology ETF,NASDAQ Global MarketSM,CANC
 CANQ,Calamos Nasdaq Equity & Income ETF,NASDAQ Global MarketSM,CANQ
-CAPN,Cayson Acquisition Corp - Ordinary Shares,NASDAQ Global MarketSM,CAPN
-CAPNR,Cayson Acquisition Corp - Right,NASDAQ Global MarketSM,CAPNR
-CAPNU,Cayson Acquisition Corp - Units,NASDAQ Global MarketSM,CAPNU
+CAPN,Cayson Acquisition Corp - Ordinary Shares,NASDAQ Capital Market,CAPN
+CAPNR,Cayson Acquisition Corp - Right,NASDAQ Capital Market,CAPNR
+CAPNU,Cayson Acquisition Corp - Units,NASDAQ Capital Market,CAPNU
 CAPR,"Capricor Therapeutics, Inc. - Common Stock",NASDAQ Global Select MarketSM,CAPR
 CAPS,Capstone Holding Corp. - Common Stock,NASDAQ Capital Market,CAPS
 CAQ,Cambridge Acquisition Corp. - Class A Ordinary Shares,NASDAQ Global MarketSM,CAQ
@@ -9390,7 +9391,6 @@ IBIT,iShares Bitcoin Trust ETF,NASDAQ Global MarketSM,IBIT
 IBKR,"Interactive Brokers Group, Inc. - Class A Common Stock",NASDAQ Global Select MarketSM,IBKR
 IBOT,VanEck Robotics ETF,NASDAQ Global MarketSM,IBOT
 IBRX,"ImmunityBio, Inc. - Common Stock",NASDAQ Global Select MarketSM,IBRX
-IBTG,iShares iBonds Dec 2026 Term Treasury ETF,NASDAQ Global MarketSM,IBTG
 IBTH,iShares iBonds Dec 2027 Term Treasury ETF,NASDAQ Global MarketSM,IBTH
 IBTI,iShares iBonds Dec 2028 Term Treasury ETF,NASDAQ Global MarketSM,IBTI
 IBTJ,iShares iBonds Dec 2029 Term Treasury ETF,NASDAQ Global MarketSM,IBTJ
@@ -9739,9 +9739,6 @@ KOSS,Koss Corporation - Common Stock,NASDAQ Capital Market,KOSS
 KPLT,"Katapult Holdings, Inc. - Common Stock",NASDAQ Global MarketSM,KPLT
 KPRX,"Kiora Pharmaceuticals, Inc.  - Common Stock",NASDAQ Capital Market,KPRX
 KQQQ,Kurv Technology Titans Select ETF,NASDAQ Global MarketSM,KQQQ
-KRAQ,KRAKacquisition Corp - Class A Ordinary Shares,NASDAQ Global MarketSM,KRAQ
-KRAQU,KRAKacquisition Corp - Unit,NASDAQ Global MarketSM,KRAQU
-KRAQW,KRAKacquisition Corp - Warrants,NASDAQ Global MarketSM,KRAQW
 KRKR,36Kr Holdings Inc. - American Depositary Shares,NASDAQ Capital Market,KRKR
 KRMD,"KORU Medical Systems, Inc. - Common Stock",NASDAQ Capital Market,KRMD
 KRNT,Kornit Digital Ltd. - Ordinary Shares,NASDAQ Global Select MarketSM,KRNT
@@ -10428,6 +10425,9 @@ NSSC,"NAPCO Security Technologies, Inc. - Common Stock",NASDAQ Global Select Mar
 NSYS,Nortech Systems Incorporated - Common Stock,NASDAQ Capital Market,NSYS
 NTAL,GraniteShares 2x Long NTAP Daily ETF,NASDAQ Global MarketSM,NTAL
 NTAP,"NetApp, Inc. - Common Stock",NASDAQ Global Select MarketSM,NTAP
+NTAQ,KRAKacquisition Corp - Class A Ordinary Shares,NASDAQ Global MarketSM,NTAQ
+NTAQU,KRAKacquisition Corp - Unit,NASDAQ Global MarketSM,NTAQU
+NTAQW,KRAKacquisition Corp - Warrants,NASDAQ Global MarketSM,NTAQW
 NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,NASDAQ Capital Market,NTCL
 NTCR,Nuveen Technology & Infrastructure Credit ETF,NASDAQ Global MarketSM,NTCR
 NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ Global Select MarketSM,NTCT
@@ -12315,6 +12315,7 @@ WLTH,Wealthfront Corporation - Common Stock,NASDAQ Global Select MarketSM,WLTH
 WMG,Warner Music Group Corp. - Class A Common Stock,NASDAQ Global Select MarketSM,WMG
 WMT,Walmart Inc. - Common Stock,NASDAQ Global Select MarketSM,WMT
 WNEB,"Western New England Bancorp, Inc. - Common Stock",NASDAQ Global Select MarketSM,WNEB
+WNTN,Winton Managed Futures ETF,NASDAQ Global MarketSM,WNTN
 WNW,Meiwu Technology Company Limited - Ordinary Shares,NASDAQ Capital Market,WNW
 WOK,WORK Medical Technology Group LTD - Class A Ordinary Shares,NASDAQ Capital Market,WOK
 WOOD,iShares Global Timber & Forestry ETF,NASDAQ Global MarketSM,WOOD

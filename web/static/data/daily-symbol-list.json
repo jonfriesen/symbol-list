@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "data": [
   {
    "symbol": "ONE",
@@ -4070,6 +4070,18 @@
    ]
   },
   {
+   "symbol": "WATR",
+   "name": "Current Water Technologies Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "WATR.V",
+   "instruments": [
+    {
+     "name": "Current Water Technologies Inc.",
+     "symbol": "WATR"
+    }
+   ]
+  },
+  {
    "symbol": "CVW",
    "name": "CVW Sustainable Royalties Inc.",
    "exchange": "TSXV",
@@ -6066,18 +6078,6 @@
     {
      "name": "Galactic Gold Corp.",
      "symbol": "GGAU"
-    }
-   ]
-  },
-  {
-   "symbol": "GAL",
-   "name": "Galantas Gold Corporation",
-   "exchange": "TSXV",
-   "yahoo_symbol": "GAL.V",
-   "instruments": [
-    {
-     "name": "Galantas Gold Corporation",
-     "symbol": "GAL"
     }
    ]
   },
@@ -9178,18 +9178,6 @@
     {
      "name": "Luca Mining Corp.",
      "symbol": "LUCA"
-    }
-   ]
-  },
-  {
-   "symbol": "LKY",
-   "name": "Lucky Minerals Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "LKY.V",
-   "instruments": [
-    {
-     "name": "Lucky Minerals Inc.",
-     "symbol": "LKY"
     }
    ]
   },
@@ -15002,6 +14990,18 @@
     {
      "name": "Terra Rossa Gold Ltd.",
      "symbol": "TRR"
+    }
+   ]
+  },
+  {
+   "symbol": "TKZ",
+   "name": "Terravik Metals Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "TKZ.V",
+   "instruments": [
+    {
+     "name": "Terravik Metals Corp.",
+     "symbol": "TKZ"
     }
    ]
   },
@@ -30170,6 +30170,18 @@
     {
      "name": "G Mining Ventures J",
      "symbol": "GMIN"
+    }
+   ]
+  },
+  {
+   "symbol": "GAL",
+   "name": "Galantas Gold Corporation",
+   "exchange": "TSX",
+   "yahoo_symbol": "GAL.TO",
+   "instruments": [
+    {
+     "name": "Galantas Gold Corp",
+     "symbol": "GAL"
     }
    ]
   },
@@ -73062,19 +73074,19 @@
   {
    "symbol": "CAPN",
    "name": "Cayson Acquisition Corp - Ordinary Shares",
-   "exchange": "NASDAQ Global MarketSM",
+   "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "CAPN"
   },
   {
    "symbol": "CAPNR",
    "name": "Cayson Acquisition Corp - Right",
-   "exchange": "NASDAQ Global MarketSM",
+   "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "CAPNR"
   },
   {
    "symbol": "CAPNU",
    "name": "Cayson Acquisition Corp - Units",
-   "exchange": "NASDAQ Global MarketSM",
+   "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "CAPNU"
   },
   {
@@ -82240,12 +82252,6 @@
    "yahoo_symbol": "IBRX"
   },
   {
-   "symbol": "IBTG",
-   "name": "iShares iBonds Dec 2026 Term Treasury ETF",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "IBTG"
-  },
-  {
    "symbol": "IBTH",
    "name": "iShares iBonds Dec 2027 Term Treasury ETF",
    "exchange": "NASDAQ Global MarketSM",
@@ -84332,24 +84338,6 @@
    "name": "Kurv Technology Titans Select ETF",
    "exchange": "NASDAQ Global MarketSM",
    "yahoo_symbol": "KQQQ"
-  },
-  {
-   "symbol": "KRAQ",
-   "name": "KRAKacquisition Corp - Class A Ordinary Shares",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "KRAQ"
-  },
-  {
-   "symbol": "KRAQU",
-   "name": "KRAKacquisition Corp - Unit",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "KRAQU"
-  },
-  {
-   "symbol": "KRAQW",
-   "name": "KRAKacquisition Corp - Warrants",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "KRAQW"
   },
   {
    "symbol": "KRKR",
@@ -88466,6 +88454,24 @@
    "name": "NetApp, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "NTAP"
+  },
+  {
+   "symbol": "NTAQ",
+   "name": "KRAKacquisition Corp - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NTAQ"
+  },
+  {
+   "symbol": "NTAQU",
+   "name": "KRAKacquisition Corp - Unit",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NTAQU"
+  },
+  {
+   "symbol": "NTAQW",
+   "name": "KRAKacquisition Corp - Warrants",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NTAQW"
   },
   {
    "symbol": "NTCL",
@@ -99788,6 +99794,12 @@
    "name": "Western New England Bancorp, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "WNEB"
+  },
+  {
+   "symbol": "WNTN",
+   "name": "Winton Managed Futures ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "WNTN"
   },
   {
    "symbol": "WNW",
