@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "data": [
   {
    "symbol": "ONE",
@@ -50626,6 +50626,12 @@
    "yahoo_symbol": "ANEL"
   },
   {
+   "symbol": "ANGG",
+   "name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ANGG"
+  },
+  {
    "symbol": "ANGH",
    "name": "Anghami Inc. - Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
@@ -50660,6 +50666,12 @@
    "name": "SEI Ang Research Enhanced U.S. Large Cap ETF",
    "exchange": "NASDAQ Global MarketSM",
    "yahoo_symbol": "ANGU"
+  },
+  {
+   "symbol": "ANGV",
+   "name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ANGV"
   },
   {
    "symbol": "ANIK",
@@ -53219,7 +53231,7 @@
   },
   {
    "symbol": "BOLD",
-   "name": "Boundless Bio, Inc. - Common Stock",
+   "name": "Serapha Bio, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "BOLD"
   },
@@ -61372,12 +61384,6 @@
    "yahoo_symbol": "GLBS"
   },
   {
-   "symbol": "GLCR",
-   "name": "GlacierShares Nasdaq Iceland ETF",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "GLCR"
-  },
-  {
    "symbol": "GLDB",
    "name": "IDX Alternative FIAT ETF",
    "exchange": "NASDAQ Global MarketSM",
@@ -65800,12 +65806,6 @@
    "yahoo_symbol": "LAUR"
   },
   {
-   "symbol": "LAWR",
-   "name": "Robot Consulting Co., Ltd. - ADS",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "LAWR"
-  },
-  {
    "symbol": "LBGJ",
    "name": "Li Bang International Corporation Inc. - Class A Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
@@ -66590,12 +66590,6 @@
    "name": "Lam Research Corporation - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "LRCX"
-  },
-  {
-   "symbol": "LRE",
-   "name": "Lead Real Estate Co., Ltd - American Depositary Shares",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "LRE"
   },
   {
    "symbol": "LRGE",
@@ -67688,12 +67682,6 @@
    "name": "MarketWise, Inc. - Class A Common Stock",
    "exchange": "NASDAQ Global MarketSM",
    "yahoo_symbol": "MKTW"
-  },
-  {
-   "symbol": "MKTX",
-   "name": "MarketAxess Holdings, Inc. - Common Stock",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "MKTX"
   },
   {
    "symbol": "MKZR",
@@ -69269,13 +69257,13 @@
   },
   {
    "symbol": "NIVF",
-   "name": "NewGenIvf Group Limited - Class A Ordinary Shares",
+   "name": "NewGen Global Limited - Class A Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "NIVF"
   },
   {
    "symbol": "NIVFW",
-   "name": "NewGenIvf Group Limited - Warrants",
+   "name": "NewGen Global Limited - Warrants",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "NIVFW"
   },
@@ -75436,12 +75424,6 @@
    "yahoo_symbol": "SEPN"
   },
   {
-   "symbol": "SEPQ",
-   "name": "STF Tactical Growth \u0026 Income ETF",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "SEPQ"
-  },
-  {
    "symbol": "SERA",
    "name": "Sera Prognostics, Inc. - Class A Common Stock",
    "exchange": "NASDAQ Global MarketSM",
@@ -78866,12 +78848,6 @@
    "name": "Take-Two Interactive Software, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "TTWO"
-  },
-  {
-   "symbol": "TUG",
-   "name": "STF Tactical Growth ETF",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "TUG"
   },
   {
    "symbol": "TULP",
@@ -85634,24 +85610,6 @@
    "name": "Choice Hotels International, Inc. Common Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "CHH"
-  },
-  {
-   "symbol": "CHMI",
-   "name": "Cherry Hill Mortgage Investment Corporation Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "CHMI"
-  },
-  {
-   "symbol": "CHMI$A",
-   "name": "Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "CHMI$A"
-  },
-  {
-   "symbol": "CHMI$B",
-   "name": "Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "CHMI$B"
   },
   {
    "symbol": "CHOW",
@@ -92806,6 +92764,18 @@
    "yahoo_symbol": "MITT$C"
   },
   {
+   "symbol": "MITT$D",
+   "name": "TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "MITT$D"
+  },
+  {
+   "symbol": "MITT$E",
+   "name": "TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "MITT$E"
+  },
+  {
    "symbol": "MIY",
    "name": "Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock",
    "exchange": "NYSE",
@@ -94238,6 +94208,12 @@
    "name": "NetSTREIT Corp. Common Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "NTST"
+  },
+  {
+   "symbol": "NTZ",
+   "name": "Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)",
+   "exchange": "NYSE",
+   "yahoo_symbol": "NTZ"
   },
   {
    "symbol": "NU",
@@ -98033,7 +98009,7 @@
   },
   {
    "symbol": "SRV",
-   "name": "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest",
+   "name": "NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest",
    "exchange": "NYSE",
    "yahoo_symbol": "SRV"
   },

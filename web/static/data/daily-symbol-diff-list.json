@@ -1,96 +1,90 @@
 {
  "added": [
   {
-   "symbol": "AQM",
-   "name": "Aquitaine Metals Corp.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "AQM.V",
-   "instruments": [
-    {
-     "name": "Aquitaine Metals Corp.",
-     "symbol": "AQM"
-    }
-   ]
-  },
-  {
-   "symbol": "WTWO",
-   "name": "W2 Critical Minerals Corp.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "WTWO.V",
-   "instruments": [
-    {
-     "name": "W2 Critical Minerals Corp.",
-     "symbol": "WTWO"
-    }
-   ]
-  },
-  {
-   "symbol": "BELW",
-   "name": "Airo Bellwether ETF",
+   "symbol": "ANGG",
+   "name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "BELW"
+   "yahoo_symbol": "ANGG"
   },
   {
-   "symbol": "FFM",
-   "name": "Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "FFM"
-  },
-  {
-   "symbol": "LARSU",
-   "name": "Laris Growth Acquisition Corp. - Units",
+   "symbol": "ANGV",
+   "name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "LARSU"
+   "yahoo_symbol": "ANGV"
   },
   {
-   "symbol": "RW",
-   "name": "Rainwater Equity ETF",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "RW"
+   "symbol": "MITT$D",
+   "name": "TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "MITT$D"
+  },
+  {
+   "symbol": "MITT$E",
+   "name": "TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "MITT$E"
+  },
+  {
+   "symbol": "NTZ",
+   "name": "Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)",
+   "exchange": "NYSE",
+   "yahoo_symbol": "NTZ"
   }
  ],
  "removed": [
   {
-   "symbol": "IRDM",
-   "name": "Iridium Communications Inc - Common Stock",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "IRDM"
+   "symbol": "CHMI",
+   "name": "Cherry Hill Mortgage Investment Corporation Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CHMI"
   },
   {
-   "symbol": "GRF",
-   "name": "Green Rise Foods Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "GRF.V",
-   "instruments": [
-    {
-     "name": "Green Rise Foods Inc.",
-     "symbol": "GRF"
-    }
-   ]
-  },
-  {
-   "symbol": "AYTU",
-   "name": "Aytu BioPharma, Inc.  - Common Stock",
+   "symbol": "LAWR",
+   "name": "Robot Consulting Co., Ltd. - ADS",
    "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "AYTU"
+   "yahoo_symbol": "LAWR"
   },
   {
-   "symbol": "TRIB",
-   "name": "Trinity Biotech plc - American Depositary Shares",
+   "symbol": "GLCR",
+   "name": "GlacierShares Nasdaq Iceland ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "GLCR"
+  },
+  {
+   "symbol": "CHMI$A",
+   "name": "Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CHMI$A"
+  },
+  {
+   "symbol": "LRE",
+   "name": "Lead Real Estate Co., Ltd - American Depositary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "LRE"
+  },
+  {
+   "symbol": "SEPQ",
+   "name": "STF Tactical Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "SEPQ"
+  },
+  {
+   "symbol": "TUG",
+   "name": "STF Tactical Growth ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "TUG"
+  },
+  {
+   "symbol": "MKTX",
+   "name": "MarketAxess Holdings, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "TRIB"
+   "yahoo_symbol": "MKTX"
   },
   {
-   "symbol": "BDCZ",
-   "name": "ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",
-   "exchange": "NYSE ARCA",
-   "yahoo_symbol": "BDCZ"
-  },
-  {
-   "symbol": "UCIB",
-   "name": "ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",
-   "exchange": "NYSE ARCA",
-   "yahoo_symbol": "UCIB"
+   "symbol": "CHMI$B",
+   "name": "Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CHMI$B"
   }
  ]
 }
