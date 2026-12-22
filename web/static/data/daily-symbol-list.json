@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "data": [
   {
    "symbol": "ONE",
@@ -6646,6 +6646,18 @@
    ]
   },
   {
+   "symbol": "GOFL",
+   "name": "Goldflare Exploration Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "GOFL.V",
+   "instruments": [
+    {
+     "name": "Goldflare Exploration Inc.",
+     "symbol": "GOFL"
+    }
+   ]
+  },
+  {
    "symbol": "GORO",
    "name": "Goldgroup Mining Inc.",
    "exchange": "TSXV",
@@ -8110,10 +8122,6 @@
     {
      "name": "Jackpot Digital Inc.",
      "symbol": "JJ"
-    },
-    {
-     "name": "Jackpot Digital Inc.Rts ex22Dec26",
-     "symbol": "JJ.RT"
     }
    ]
   },
@@ -23470,18 +23478,18 @@
    ]
   },
   {
-   "symbol": "CHE.DB.I",
-   "name": "Chemtrade Logistics Income Fund",
+   "symbol": "CHEM",
+   "name": "Chemtrade Inc.",
    "exchange": "TSX",
-   "yahoo_symbol": "CHE.DB.I.TO",
+   "yahoo_symbol": "CHEM.TO",
    "instruments": [
     {
-     "name": "Chemtrade LgstIc 7Db",
-     "symbol": "CHE.DB.I"
+     "name": "Chemtrade Logistc Un",
+     "symbol": "CHEM"
     },
     {
-     "name": "Chemtrade Logistc Un",
-     "symbol": "CHE.UN"
+     "name": "Chemtrade LgstIc 7Db",
+     "symbol": "CHEM.DB.I"
     }
    ]
   },
@@ -48838,6 +48846,12 @@
    "yahoo_symbol": "AASE"
   },
   {
+   "symbol": "AATD",
+   "name": "Serapha Bio, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "AATD"
+  },
+  {
    "symbol": "AAUB",
    "name": "Alpha Architect US Equity 4 ETF",
    "exchange": "NASDAQ Global MarketSM",
@@ -49376,12 +49390,6 @@
    "name": "ADS-TEC ENERGY PLC - Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "ADSE"
-  },
-  {
-   "symbol": "ADSEW",
-   "name": "ADS-TEC ENERGY PLC - Warrant",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "ADSEW"
   },
   {
    "symbol": "ADSK",
@@ -53230,12 +53238,6 @@
    "yahoo_symbol": "BOKF"
   },
   {
-   "symbol": "BOLD",
-   "name": "Serapha Bio, Inc. - Common Stock",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "BOLD"
-  },
-  {
    "symbol": "BOLT",
    "name": "Bolt Biotherapeutics, Inc. - Common Stock",
    "exchange": "NASDAQ Capital Market",
@@ -56158,12 +56160,6 @@
    "yahoo_symbol": "CRGOW"
   },
   {
-   "symbol": "CRIS",
-   "name": "Curis, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "CRIS"
-  },
-  {
    "symbol": "CRMD",
    "name": "CorMedix Inc. - Common Stock",
    "exchange": "NASDAQ Global MarketSM",
@@ -58066,6 +58062,12 @@
    "yahoo_symbol": "EGGQ"
   },
   {
+   "symbol": "EGGZ",
+   "name": "NestYield Active Treasury Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "EGGZ"
+  },
+  {
    "symbol": "EGHA",
    "name": "EGH Acquisition Corp. - Class A ordinary shares",
    "exchange": "NASDAQ Global MarketSM",
@@ -58358,6 +58360,12 @@
    "name": "Energys Group Limited - Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "ENGS"
+  },
+  {
+   "symbol": "ENGY",
+   "name": "Expion Energy, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ENGY"
   },
   {
    "symbol": "ENHE",
@@ -81518,12 +81526,6 @@
    "name": "XPEL, Inc. - Common Stock",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "XPEL"
-  },
-  {
-   "symbol": "XPON",
-   "name": "Expion Energy, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "XPON"
   },
   {
    "symbol": "XPU",
