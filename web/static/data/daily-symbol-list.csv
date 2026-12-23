@@ -308,6 +308,7 @@ COLL.P,Collingwood Resources Corp.,TSXV,COLL.P.V,Collingwood Resources Corp.,COL
 CAD,Colonial Coal International Corp.,TSXV,CAD.V,Colonial Coal International Corp,CAD
 CLUS,Colossus Resources Corp.,TSXV,CLUS.V,Colossus Resources Corp.,CLUS
 TIE,Coloured Ties Capital Inc.,TSXV,TIE.V,Coloured Ties Capital Inc.,TIE
+COLT,Colt Silver Corp.,TSXV,COLT.V,Colt Silver Corp.,COLT
 CMU,Comet Industries Ltd.,TSXV,CMU.V,Comet Industries Ltd.,CMU
 CLIC,Comet Lithium Corporation,TSXV,CLIC.V,Comet Lithium Corporation,CLIC
 CVB,Compass Gold Corporation,TSXV,CVB.V,Compass Gold Corporation,CVB
@@ -415,7 +416,6 @@ EMR,Emergent Metals Corp.,TSXV,EMR.V,Emergent Metals Corp.,EMR
 EMO,Emerita Resources Corp.,TSXV,EMO.V,Emerita Resources Corp.,EMO
 EMNT,Eminent Gold Corp.,TSXV,EMNT.V,Eminent Gold Corp.,EMNT
 EMPR,Empress Royalty Corp.,TSXV,EMPR.V,Empress Royalty Corp.,EMPR
-ENA,Enablence Technologies Inc.,TSXV,ENA.V,Enablence Technologies Inc.,ENA
 EU,Encore Energy Corp.,TSXV,EU.V,Encore Energy Corp.,EU
 ECAP.P,Endurance Capital Corp.,TSXV,ECAP.P.V,Endurance Capital Corp.,ECAP.P
 EDG,Endurance Gold Corporation,TSXV,EDG.V,Endurance Gold Corporation,EDG
@@ -741,6 +741,7 @@ LVX,Leviathan Metals Corp.,TSXV,LVX.V,Leviathan Metals Corp.,LVX
 LIFT,Li-FT Power Ltd.,TSXV,LIFT.V,Li-FT Power Ltd.,LIFT
 SCAN,"Liberty Defense Holdings, Ltd.",TSXV,SCAN.V,"Liberty Defense Holdings, Ltd.",SCAN,"Liberty Defense Holdings, Ltd wt 20Mar2027",SCAN.WT
 LIB,LibertyStream Infrastructure Partners Inc.,TSXV,LIB.V,LibertyStream Infrastructure Partners Inc.,LIB
+LCC,Libra Copper Corporation,TSXV,LCC.V,Libra Copper Corporation,LCC
 LFST,Lifeist Wellness Inc.,TSXV,LFST.V,Lifeist Wellness Inc.,LFST
 LTNG,Lightning Resource Corp.,TSXV,LTNG.V,Lightning Resource Corp.,LTNG
 LMG,Lincoln Gold Mining Inc.,TSXV,LMG.V,Lincoln Gold Mining Inc.,LMG
@@ -960,7 +961,6 @@ COO,Ostrom Climate Solutions Inc.,TSXV,COO.V,Ostrom Climate Solutions Inc.,COO
 OAM,OverActive Media Corp.,TSXV,OAM.V,OverActive Media Corp.,OAM
 PGLD,P2 Gold Inc.,TSXV,PGLD.V,P2 Gold Inc.,PGLD
 PBM,Pacific Bay Minerals Ltd.,TSXV,PBM.V,Pacific Bay Minerals Ltd.,PBM
-BKM,Pacific Booker Minerals Inc.,TSXV,BKM.V,Pacific Booker Minerals Inc.,BKM
 PEMC,Pacific Empire Minerals Corp.,TSXV,PEMC.V,Pacific Empire Minerals Corp.,PEMC
 PPM,Pacific Imperial Mines Inc.,TSXV,PPM.V,Pacific Imperial Mines Inc,PPM
 PEX,Pacific Ridge Exploration Ltd.,TSXV,PEX.V,Pacific Ridge Exploration Ltd.,PEX
@@ -1874,7 +1874,7 @@ CIA,Champion Iron Limited,TSX,CIA.TO,Champion Iron Ord J,CIA
 SCHW,Charles Schwab CDR (CAD Hedged),TSX,SCHW.TO,Chrle Schwab CDR Hgd,SCHW
 CWEB,"Charlotte's Web Holdings, Inc.",TSX,CWEB.TO,Charlotte's Web Hldg,CWEB
 CSH.UN,Chartwell Retirement Residences,TSX,CSH.UN.TO,Chartwell Retire Un,CSH.UN
-CHEM,Chemtrade Inc.,TSX,CHEM.TO,Chemtrade Logistc Un,CHEM,Chemtrade LgstIc 7Db,CHEM.DB.I
+CHEM,Chemtrade Inc.,TSX,CHEM.TO,Chemtrade Inc.,CHEM,"Chemtrade Inc, 7Db",CHEM.DB.I
 CVX,Chevron CDR (CAD Hedged),TSX,CVX.TO,Chevron CDR Hgd,CVX
 CGG,China Gold International Resources Corp. Ltd.,TSX,CGG.TO,China Gld Intl Res J,CGG
 CMGS,Chipotle CDR (CAD Hedged),TSX,CMGS.TO,Chipotle CDR Hgd,CMGS
@@ -2191,6 +2191,7 @@ LLY,Eli Lilly CDR (CAD Hedged),TSX,LLY.TO,Eli Lilly CDR Hgd,LLY
 ELO,Eloro Resources Ltd.,TSX,ELO.TO,Eloro Resources J,ELO
 EMA,Emera Incorporated,TSX,EMA.TO,Emera Incorporated,EMA,Emera Inc. Ser A Pr,EMA.PR.A,Emera Inc. Ser C Pr ,EMA.PR.C,Emera Inc. Ser E Pr,EMA.PR.E,Emera Inc. Ser F Pr,EMA.PR.F,Emera Inc. Ser H Pr,EMA.PR.H,Emera Inc. Ser J Pr,EMA.PR.J,Emera Inc. Ser L Pr,EMA.PR.L
 EMP.A,Empire Company Limited,TSX,EMP.A.TO,Empire Co Cl A NV,EMP.A
+ENA,Enablence Technologies Inc.,TSX,ENA.TO,Enablence Tech Inc,ENA
 ENB,Enbridge Inc.,TSX,ENB.TO,Enbridge Inc.,ENB,Enbridge Ser 9 Pr,ENB.PF.A,Enbridge Ser 11 Pr,ENB.PF.C,Enbridge Ser 13 Pr,ENB.PF.E,Enbridge Ser 15 Pr,ENB.PF.G,Enbridge Ser 19 Pr,ENB.PF.K,Enbridge Ser L US Pr,ENB.PF.U,Enbridge Ser 5 US Pr,ENB.PF.V,Enbridge 5.50% Pr,ENB.PR.A,Enbridge Inc Sr B Pr,ENB.PR.B,Enbridge Inc Sr D Pr,ENB.PR.D,Enbridge Inc Sr F Pr,ENB.PR.F,Enbridge Inc Sr G Pr,ENB.PR.G,Enbridge Inc Sr H Pr,ENB.PR.H,Enbridge Inc Sr I Pr,ENB.PR.I,Enbridge Ser 7 Pr,ENB.PR.J,Enbridge Inc Sr N Pr,ENB.PR.N,Enbridge Inc Sr P Pr,ENB.PR.P,Enbridge Inc Sr R Pr,ENB.PR.T,Enbridge Ser 1 US Pr,ENB.PR.V,Enbridge Ser 3 Pr,ENB.PR.Y,Enbridge Inc Sr 4 Pr,ENB.PR.Z
 EDV,Endeavour Mining plc,TSX,EDV.TO,Endeavour Mining Ord,EDV
 EDR,Endeavour Silver Corp.,TSX,EDR.TO,Endeavour Silver J,EDR
@@ -3655,7 +3656,6 @@ TMO,Thermo Fisher CDR (CAD Hedged),TSX,TMO.TO,ThermoFisher CDR Hgd,TMO
 THNC,Thinkific Labs Inc.,TSX,THNC.TO,Thinkific Labs Inc.,THNC
 TRI,Thomson Reuters Corporation,TSX,TRI.TO,Thomson Reuters Corp,TRI,Thomson Reuter Pr II,TRI.PR.B
 TWM,Tidewater Midstream and Infrastructure Ltd.,TSX,TWM.TO,Tidewater MdStrmInfr,TWM,Twater Mdstrm USubDb,TWM.DB.A
-LCFS,Tidewater Renewables Ltd.,TSX,LCFS.TO,Tidewater Renew,LCFS
 TLRY,"Tilray Brands, Inc.",TSX,TLRY.TO,Tilray Brands J,TLRY
 TF,Timbercreek Financial Corp.,TSX,TF.TO,Timbercreek Fin Corp,TF,Timbercrk Fin 5.25Db,TF.DB.D,Timbercrk Fin 5% Deb,TF.DB.E,Timbercrk Fin 7.5 Db,TF.DB.F
 TINY,Tiny Ltd.,TSX,TINY.TO,Tiny Ltd,TINY,Tiny Ltd Wts,TINY.WT
@@ -5076,7 +5076,6 @@ CSHRW,CoinShares PLC - Warrants,NASDAQ Capital Market,CSHRW
 CSIQ,Canadian Solar Inc. - Common Shares,NASDAQ Global Select MarketSM,CSIQ
 CSPI,CSP Inc. - Common Stock,NASDAQ Global MarketSM,CSPI
 CSQ,Calamos Strategic Total Return Fund - Closed End Fund,NASDAQ Global Select MarketSM,CSQ
-CSTE,Caesarstone Ltd. - Ordinary Shares,NASDAQ Global Select MarketSM,CSTE
 CSTL,"Castle Biosciences, Inc. - Common stock",NASDAQ Global MarketSM,CSTL
 CSWC,Capital Southwest Corporation - Common Stock,NASDAQ Global Select MarketSM,CSWC
 CSX,CSX Corporation - Common Stock,NASDAQ Global Select MarketSM,CSX
@@ -7660,7 +7659,7 @@ PHAR,"Pharming Group N.V. - ADS, each representing 10 ordinary shares",NASDAQ Gl
 PHAT,"Phathom Pharmaceuticals, Inc. - Common Stock",NASDAQ Global Select MarketSM,PHAT
 PHIO,Phio Pharmaceuticals Corp. - Common Stock,NASDAQ Capital Market,PHIO
 PHO,Invesco Water Resources ETF,NASDAQ Global MarketSM,PHO
-PHOE,Phoenix Asia Holdings Limited - Ordinary Shares,NASDAQ Capital Market,PHOE
+PHOE,Phoenix Asia Holdings Limited - Class A Ordinary Shares,NASDAQ Capital Market,PHOE
 PHOS,First Phosphate Corp. - American Depositary Shares,NASDAQ Global MarketSM,PHOS
 PHUN,"Phunware, Inc. - Common Stock",NASDAQ Capital Market,PHUN
 PHVS,Pharvaris N.V. - Ordinary Shares,NASDAQ Global Select MarketSM,PHVS
@@ -7880,6 +7879,8 @@ QMID,WisdomTree U.S. MidCap Quality Growth Fund,NASDAQ Global MarketSM,QMID
 QMLS,"QumulusAI, Inc. - Common Stock",NASDAQ Global MarketSM,QMLS
 QMOM,Alpha Architect U.S. Quantitative Momentum ETF,NASDAQ Global MarketSM,QMOM
 QNBC,QNB Corp. - Common Stock,NASDAQ Capital Market,QNBC
+QNDB,State Street Nasdaq 100 Laddered 10% Buffer ETF,NASDAQ Global MarketSM,QNDB
+QNDP,State Street Nasdaq Equity Premium Yield ETF,NASDAQ Global MarketSM,QNDP
 QNDX,State Street SPDR Portfolio Nasdaq 100 ETF,NASDAQ Global MarketSM,QNDX
 QNME,"Quanome Technologies, Inc. - Common Stock",NASDAQ Capital Market,QNME
 QNRX,"Quoin Pharmaceuticals, Ltd. - American Depositary Shares",NASDAQ Capital Market,QNRX
@@ -8306,7 +8307,7 @@ SIGA,SIGA Technologies Inc. - Common Stock,NASDAQ Global MarketSM,SIGA
 SIGI,"Selective Insurance Group, Inc. - Common Stock",NASDAQ Global Select MarketSM,SIGI
 SIGIP,"Selective Insurance Group, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 4.60% Non-Cumulative Preferred Stock, Series B",NASDAQ Global Select MarketSM,SIGIP
 SILC,Silicom Ltd - Ordinary Shares,NASDAQ Global Select MarketSM,SILC
-SILO,"Silo Pharma, Inc. - Common Stock",NASDAQ Capital Market,SILO
+SILO,"Silo Innovations, Inc. - Common Stock",NASDAQ Capital Market,SILO
 SIMA,SIM Acquisition Corp. I - Class A Ordinary Shares,NASDAQ Capital Market,SIMA
 SIMAU,SIM Acquisition Corp. I - Unit,NASDAQ Capital Market,SIMAU
 SIMAW,SIM Acquisition Corp. I - Warrant,NASDAQ Capital Market,SIMAW
@@ -10262,7 +10263,6 @@ EC,Ecopetrol S.A. American Depositary Shares,NYSE,EC
 ECAT,BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest,NYSE,ECAT
 ECC,Eagle Point Credit Company Common Share of Beneficial Interest,NYSE,ECC
 ECC$D,Eagle Point Credit Company 6.75% Series D Preferred Stock,NYSE,ECC$D
-ECCC,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,NYSE,ECCC
 ECCU,Eagle Point Credit Company 7.75% Notes due 2030,NYSE,ECCU
 ECCV,Eagle Point Credit Company 5.375% Notes due 2029,NYSE,ECCV
 ECF,Ellsworth Growth and Income Fund Ltd.,NYSE MKT,ECF

@@ -1,90 +1,100 @@
 {
  "added": [
   {
-   "symbol": "GOFL",
-   "name": "Goldflare Exploration Inc.",
+   "symbol": "COLT",
+   "name": "Colt Silver Corp.",
    "exchange": "TSXV",
-   "yahoo_symbol": "GOFL.V",
+   "yahoo_symbol": "COLT.V",
    "instruments": [
     {
-     "name": "Goldflare Exploration Inc.",
-     "symbol": "GOFL"
+     "name": "Colt Silver Corp.",
+     "symbol": "COLT"
     }
    ]
   },
   {
-   "symbol": "CHEM",
-   "name": "Chemtrade Inc.",
+   "symbol": "LCC",
+   "name": "Libra Copper Corporation",
+   "exchange": "TSXV",
+   "yahoo_symbol": "LCC.V",
+   "instruments": [
+    {
+     "name": "Libra Copper Corporation",
+     "symbol": "LCC"
+    }
+   ]
+  },
+  {
+   "symbol": "ENA",
+   "name": "Enablence Technologies Inc.",
    "exchange": "TSX",
-   "yahoo_symbol": "CHEM.TO",
+   "yahoo_symbol": "ENA.TO",
    "instruments": [
     {
-     "name": "Chemtrade Logistc Un",
-     "symbol": "CHEM"
-    },
-    {
-     "name": "Chemtrade LgstIc 7Db",
-     "symbol": "CHEM.DB.I"
+     "name": "Enablence Tech Inc",
+     "symbol": "ENA"
     }
    ]
   },
   {
-   "symbol": "AATD",
-   "name": "Serapha Bio, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "AATD"
-  },
-  {
-   "symbol": "EGGZ",
-   "name": "NestYield Active Treasury Income ETF",
+   "symbol": "QNDB",
+   "name": "State Street Nasdaq 100 Laddered 10% Buffer ETF",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "EGGZ"
+   "yahoo_symbol": "QNDB"
   },
   {
-   "symbol": "ENGY",
-   "name": "Expion Energy, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "ENGY"
+   "symbol": "QNDP",
+   "name": "State Street Nasdaq Equity Premium Yield ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "QNDP"
   }
  ],
  "removed": [
   {
-   "symbol": "XPON",
-   "name": "Expion Energy, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "XPON"
+   "symbol": "ECCC",
+   "name": "Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031",
+   "exchange": "NYSE",
+   "yahoo_symbol": "ECCC"
   },
   {
-   "symbol": "ADSEW",
-   "name": "ADS-TEC ENERGY PLC - Warrant",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "ADSEW"
-  },
-  {
-   "symbol": "BOLD",
-   "name": "Serapha Bio, Inc. - Common Stock",
+   "symbol": "CSTE",
+   "name": "Caesarstone Ltd. - Ordinary Shares",
    "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "BOLD"
+   "yahoo_symbol": "CSTE"
   },
   {
-   "symbol": "CRIS",
-   "name": "Curis, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "CRIS"
-  },
-  {
-   "symbol": "CHE.DB.I",
-   "name": "Chemtrade Logistics Income Fund",
-   "exchange": "TSX",
-   "yahoo_symbol": "CHE.DB.I.TO",
+   "symbol": "ENA",
+   "name": "Enablence Technologies Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "ENA.V",
    "instruments": [
     {
-     "name": "Chemtrade LgstIc 7Db",
-     "symbol": "CHE.DB.I"
-    },
+     "name": "Enablence Technologies Inc.",
+     "symbol": "ENA"
+    }
+   ]
+  },
+  {
+   "symbol": "BKM",
+   "name": "Pacific Booker Minerals Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "BKM.V",
+   "instruments": [
     {
-     "name": "Chemtrade Logistc Un",
-     "symbol": "CHE.UN"
+     "name": "Pacific Booker Minerals Inc.",
+     "symbol": "BKM"
+    }
+   ]
+  },
+  {
+   "symbol": "LCFS",
+   "name": "Tidewater Renewables Ltd.",
+   "exchange": "TSX",
+   "yahoo_symbol": "LCFS.TO",
+   "instruments": [
+    {
+     "name": "Tidewater Renew",
+     "symbol": "LCFS"
     }
    ]
   }

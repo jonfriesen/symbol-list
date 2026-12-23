@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "data": [
   {
    "symbol": "ONE",
@@ -3722,6 +3722,18 @@
    ]
   },
   {
+   "symbol": "COLT",
+   "name": "Colt Silver Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "COLT.V",
+   "instruments": [
+    {
+     "name": "Colt Silver Corp.",
+     "symbol": "COLT"
+    }
+   ]
+  },
+  {
    "symbol": "CMU",
    "name": "Comet Industries Ltd.",
    "exchange": "TSXV",
@@ -5018,18 +5030,6 @@
     {
      "name": "Empress Royalty Corp.",
      "symbol": "EMPR"
-    }
-   ]
-  },
-  {
-   "symbol": "ENA",
-   "name": "Enablence Technologies Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "ENA.V",
-   "instruments": [
-    {
-     "name": "Enablence Technologies Inc.",
-     "symbol": "ENA"
     }
    ]
   },
@@ -8970,6 +8970,18 @@
    ]
   },
   {
+   "symbol": "LCC",
+   "name": "Libra Copper Corporation",
+   "exchange": "TSXV",
+   "yahoo_symbol": "LCC.V",
+   "instruments": [
+    {
+     "name": "Libra Copper Corporation",
+     "symbol": "LCC"
+    }
+   ]
+  },
+  {
    "symbol": "LFST",
    "name": "Lifeist Wellness Inc.",
    "exchange": "TSXV",
@@ -11622,18 +11634,6 @@
     {
      "name": "Pacific Bay Minerals Ltd.",
      "symbol": "PBM"
-    }
-   ]
-  },
-  {
-   "symbol": "BKM",
-   "name": "Pacific Booker Minerals Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "BKM.V",
-   "instruments": [
-    {
-     "name": "Pacific Booker Minerals Inc.",
-     "symbol": "BKM"
     }
    ]
   },
@@ -23484,11 +23484,11 @@
    "yahoo_symbol": "CHEM.TO",
    "instruments": [
     {
-     "name": "Chemtrade Logistc Un",
+     "name": "Chemtrade Inc.",
      "symbol": "CHEM"
     },
     {
-     "name": "Chemtrade LgstIc 7Db",
+     "name": "Chemtrade Inc, 7Db",
      "symbol": "CHEM.DB.I"
     }
    ]
@@ -27750,6 +27750,18 @@
     {
      "name": "Empire Co Cl A NV",
      "symbol": "EMP.A"
+    }
+   ]
+  },
+  {
+   "symbol": "ENA",
+   "name": "Enablence Technologies Inc.",
+   "exchange": "TSX",
+   "yahoo_symbol": "ENA.TO",
+   "instruments": [
+    {
+     "name": "Enablence Tech Inc",
+     "symbol": "ENA"
     }
    ]
   },
@@ -46906,18 +46918,6 @@
    ]
   },
   {
-   "symbol": "LCFS",
-   "name": "Tidewater Renewables Ltd.",
-   "exchange": "TSX",
-   "yahoo_symbol": "LCFS.TO",
-   "instruments": [
-    {
-     "name": "Tidewater Renew",
-     "symbol": "LCFS"
-    }
-   ]
-  },
-  {
    "symbol": "TLRY",
    "name": "Tilray Brands, Inc.",
    "exchange": "TSX",
@@ -56374,12 +56374,6 @@
    "name": "Calamos Strategic Total Return Fund - Closed End Fund",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "CSQ"
-  },
-  {
-   "symbol": "CSTE",
-   "name": "Caesarstone Ltd. - Ordinary Shares",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "CSTE"
   },
   {
    "symbol": "CSTL",
@@ -71881,7 +71875,7 @@
   },
   {
    "symbol": "PHOE",
-   "name": "Phoenix Asia Holdings Limited - Ordinary Shares",
+   "name": "Phoenix Asia Holdings Limited - Class A Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "PHOE"
   },
@@ -73198,6 +73192,18 @@
    "name": "QNB Corp. - Common Stock",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "QNBC"
+  },
+  {
+   "symbol": "QNDB",
+   "name": "State Street Nasdaq 100 Laddered 10% Buffer ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "QNDB"
+  },
+  {
+   "symbol": "QNDP",
+   "name": "State Street Nasdaq Equity Premium Yield ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "QNDP"
   },
   {
    "symbol": "QNDX",
@@ -75757,7 +75763,7 @@
   },
   {
    "symbol": "SILO",
-   "name": "Silo Pharma, Inc. - Common Stock",
+   "name": "Silo Innovations, Inc. - Common Stock",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "SILO"
   },
@@ -87490,12 +87496,6 @@
    "name": "Eagle Point Credit Company 6.75% Series D Preferred Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "ECC$D"
-  },
-  {
-   "symbol": "ECCC",
-   "name": "Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031",
-   "exchange": "NYSE",
-   "yahoo_symbol": "ECCC"
   },
   {
    "symbol": "ECCU",
