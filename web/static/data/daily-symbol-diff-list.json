@@ -1,102 +1,176 @@
 {
  "added": [
   {
-   "symbol": "COLT",
-   "name": "Colt Silver Corp.",
+   "symbol": "RNTX",
+   "name": "Rent X Residential Corp.",
    "exchange": "TSXV",
-   "yahoo_symbol": "COLT.V",
+   "yahoo_symbol": "RNTX.V",
    "instruments": [
     {
-     "name": "Colt Silver Corp.",
-     "symbol": "COLT"
+     "name": "Rent X Residential Corp.",
+     "symbol": "RNTX"
     }
    ]
   },
   {
-   "symbol": "LCC",
-   "name": "Libra Copper Corporation",
-   "exchange": "TSXV",
-   "yahoo_symbol": "LCC.V",
-   "instruments": [
-    {
-     "name": "Libra Copper Corporation",
-     "symbol": "LCC"
-    }
-   ]
-  },
-  {
-   "symbol": "ENA",
-   "name": "Enablence Technologies Inc.",
+   "symbol": "BEP",
+   "name": "Brookfield Renewable Partners Inc.",
    "exchange": "TSX",
-   "yahoo_symbol": "ENA.TO",
+   "yahoo_symbol": "BEP.TO",
    "instruments": [
     {
-     "name": "Enablence Tech Inc",
-     "symbol": "ENA"
+     "name": "Brookfld Renew LP Un",
+     "symbol": "BEP"
     }
    ]
   },
   {
-   "symbol": "QNDB",
-   "name": "State Street Nasdaq 100 Laddered 10% Buffer ETF",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "QNDB"
+   "symbol": "BEPF.PR.M",
+   "name": "Brookfield Renewable Partners L.P.",
+   "exchange": "TSX",
+   "yahoo_symbol": "BEPF.PR.M.TO",
+   "instruments": [
+    {
+     "name": "Brookfield RenewPr13",
+     "symbol": "BEPF.PR.M"
+    },
+    {
+     "name": "Brookfield RenewPr18",
+     "symbol": "BEPF.PR.R"
+    },
+    {
+     "name": "Brookfld Renew P 19",
+     "symbol": "BEPF.PR.S"
+    }
+   ]
   },
   {
-   "symbol": "QNDP",
-   "name": "State Street Nasdaq Equity Premium Yield ETF",
+   "symbol": "IPXX",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares",
    "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "QNDP"
+   "yahoo_symbol": "IPXX"
+  },
+  {
+   "symbol": "IPXXU",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXXU"
+  },
+  {
+   "symbol": "IPXXW",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Warrant",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXXW"
+  },
+  {
+   "symbol": "OAKH",
+   "name": "Oak Hill Bio Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "OAKH"
+  },
+  {
+   "symbol": "BEPF$A",
+   "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BEPF$A"
+  },
+  {
+   "symbol": "RWT$B",
+   "name": "Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "RWT$B"
   }
  ],
  "removed": [
   {
-   "symbol": "ECCC",
-   "name": "Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031",
+   "symbol": "BCCQ",
+   "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BCCQ"
+  },
+  {
+   "symbol": "BEPC",
+   "name": "Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares",
    "exchange": "NYSE",
-   "yahoo_symbol": "ECCC"
+   "yahoo_symbol": "BEPC"
   },
   {
-   "symbol": "CSTE",
-   "name": "Caesarstone Ltd. - Ordinary Shares",
+   "symbol": "CABO",
+   "name": "Cable One, Inc. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CABO"
+  },
+  {
+   "symbol": "BRAG",
+   "name": "Bragg Gaming Group Inc. - Common Shares",
    "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "CSTE"
+   "yahoo_symbol": "BRAG"
   },
   {
-   "symbol": "ENA",
-   "name": "Enablence Technologies Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "ENA.V",
-   "instruments": [
-    {
-     "name": "Enablence Technologies Inc.",
-     "symbol": "ENA"
-    }
-   ]
+   "symbol": "BEP$A",
+   "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BEP$A"
   },
   {
-   "symbol": "BKM",
-   "name": "Pacific Booker Minerals Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "BKM.V",
-   "instruments": [
-    {
-     "name": "Pacific Booker Minerals Inc.",
-     "symbol": "BKM"
-    }
-   ]
+   "symbol": "BCCQW",
+   "name": "Bleichroeder Acquisition Corp. III - Warrant",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BCCQW"
   },
   {
-   "symbol": "LCFS",
-   "name": "Tidewater Renewables Ltd.",
+   "symbol": "BEPC",
+   "name": "Brookfield Renewable Corporation",
    "exchange": "TSX",
-   "yahoo_symbol": "LCFS.TO",
+   "yahoo_symbol": "BEPC.TO",
    "instruments": [
     {
-     "name": "Tidewater Renew",
-     "symbol": "LCFS"
+     "name": "Brookfld RenewA ExSV",
+     "symbol": "BEPC"
     }
    ]
+  },
+  {
+   "symbol": "BCCQU",
+   "name": "Bleichroeder Acquisition Corp. III - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BCCQU"
+  },
+  {
+   "symbol": "BEP.PR.M",
+   "name": "Brookfield Renewable Partners L.P.",
+   "exchange": "TSX",
+   "yahoo_symbol": "BEP.PR.M.TO",
+   "instruments": [
+    {
+     "name": "Brookfield RenewPr13",
+     "symbol": "BEP.PR.M"
+    },
+    {
+     "name": "Brookfield RenewPr18",
+     "symbol": "BEP.PR.R"
+    },
+    {
+     "name": "Brookfld Renew P 19",
+     "symbol": "BEP.PR.S"
+    },
+    {
+     "name": "Brookfld Renew LP Un",
+     "symbol": "BEP.UN"
+    }
+   ]
+  },
+  {
+   "symbol": "RACC",
+   "name": "Research Alliance Corporation III - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "RACC"
+  },
+  {
+   "symbol": "LVWR",
+   "name": "LiveWire Group, Inc. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "LVWR"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "data": [
   {
    "symbol": "ONE",
@@ -12990,6 +12990,18 @@
    ]
   },
   {
+   "symbol": "RNTX",
+   "name": "Rent X Residential Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "RNTX.V",
+   "instruments": [
+    {
+     "name": "Rent X Residential Corp.",
+     "symbol": "RNTX"
+    }
+   ]
+  },
+  {
    "symbol": "RSS",
    "name": "Resaas Services Inc.",
    "exchange": "TSXV",
@@ -22538,38 +22550,34 @@
    ]
   },
   {
-   "symbol": "BEPC",
-   "name": "Brookfield Renewable Corporation",
+   "symbol": "BEP",
+   "name": "Brookfield Renewable Partners Inc.",
    "exchange": "TSX",
-   "yahoo_symbol": "BEPC.TO",
+   "yahoo_symbol": "BEP.TO",
    "instruments": [
     {
-     "name": "Brookfld RenewA ExSV",
-     "symbol": "BEPC"
+     "name": "Brookfld Renew LP Un",
+     "symbol": "BEP"
     }
    ]
   },
   {
-   "symbol": "BEP.PR.M",
+   "symbol": "BEPF.PR.M",
    "name": "Brookfield Renewable Partners L.P.",
    "exchange": "TSX",
-   "yahoo_symbol": "BEP.PR.M.TO",
+   "yahoo_symbol": "BEPF.PR.M.TO",
    "instruments": [
     {
      "name": "Brookfield RenewPr13",
-     "symbol": "BEP.PR.M"
+     "symbol": "BEPF.PR.M"
     },
     {
      "name": "Brookfield RenewPr18",
-     "symbol": "BEP.PR.R"
+     "symbol": "BEPF.PR.R"
     },
     {
      "name": "Brookfld Renew P 19",
-     "symbol": "BEP.PR.S"
-    },
-    {
-     "name": "Brookfld Renew LP Un",
-     "symbol": "BEP.UN"
+     "symbol": "BEPF.PR.S"
     }
    ]
   },
@@ -52206,24 +52214,6 @@
    "yahoo_symbol": "BCBP"
   },
   {
-   "symbol": "BCCQ",
-   "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "BCCQ"
-  },
-  {
-   "symbol": "BCCQU",
-   "name": "Bleichroeder Acquisition Corp. III - Units",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "BCCQU"
-  },
-  {
-   "symbol": "BCCQW",
-   "name": "Bleichroeder Acquisition Corp. III - Warrant",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "BCCQW"
-  },
-  {
    "symbol": "BCDA",
    "name": "BioCardia, Inc. - Common Stock",
    "exchange": "NASDAQ Capital Market",
@@ -53350,12 +53340,6 @@
    "name": "Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "BPYPP"
-  },
-  {
-   "symbol": "BRAG",
-   "name": "Bragg Gaming Group Inc. - Common Shares",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "BRAG"
   },
   {
    "symbol": "BRAI",
@@ -64416,6 +64400,24 @@
    "yahoo_symbol": "IPX"
   },
   {
+   "symbol": "IPXX",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXX"
+  },
+  {
+   "symbol": "IPXXU",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXXU"
+  },
+  {
+   "symbol": "IPXXW",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Warrant",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXXW"
+  },
+  {
    "symbol": "IQ",
    "name": "iQIYI, Inc. - American Depositary Shares",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -70122,6 +70124,12 @@
    "yahoo_symbol": "OACCW"
   },
   {
+   "symbol": "OAKH",
+   "name": "Oak Hill Bio Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "OAKH"
+  },
+  {
    "symbol": "OBA",
    "name": "Oxley Bridge Acquisition Limited - Class A Ordinary Shares",
    "exchange": "NASDAQ Global MarketSM",
@@ -73606,12 +73614,6 @@
    "name": "SMI 3Fourteen REAL Asset Allocation ETF",
    "exchange": "NASDAQ Global MarketSM",
    "yahoo_symbol": "RAA"
-  },
-  {
-   "symbol": "RACC",
-   "name": "Research Alliance Corporation III - Class A Ordinary Shares",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "RACC"
   },
   {
    "symbol": "RACD",
@@ -82747,7 +82749,7 @@
   },
   {
    "symbol": "AIN",
-   "name": "Albany International Corporation Common Stock",
+   "name": "Albany Innovative Materials, Inc. Class A Common Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "AIN"
   },
@@ -84211,21 +84213,15 @@
   },
   {
    "symbol": "BEP",
-   "name": "Brookfield Renewable Partners L.P. Limited Partnership Units",
+   "name": "Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares",
    "exchange": "NYSE",
    "yahoo_symbol": "BEP"
   },
   {
-   "symbol": "BEP$A",
+   "symbol": "BEPF$A",
    "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",
    "exchange": "NYSE",
-   "yahoo_symbol": "BEP$A"
-  },
-  {
-   "symbol": "BEPC",
-   "name": "Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares",
-   "exchange": "NYSE",
-   "yahoo_symbol": "BEPC"
+   "yahoo_symbol": "BEPF$A"
   },
   {
    "symbol": "BEPH",
@@ -85216,12 +85212,6 @@
    "name": "Corporacion America Airports SA Common Shares",
    "exchange": "NYSE",
    "yahoo_symbol": "CAAP"
-  },
-  {
-   "symbol": "CABO",
-   "name": "Cable One, Inc. Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "CABO"
   },
   {
    "symbol": "CACI",
@@ -92220,12 +92210,6 @@
    "yahoo_symbol": "LVS"
   },
   {
-   "symbol": "LVWR",
-   "name": "LiveWire Group, Inc. Common Stock",
-   "exchange": "NYSE",
-   "yahoo_symbol": "LVWR"
-  },
-  {
    "symbol": "LW",
    "name": "Lamb Weston Holdings, Inc. Common Stock ",
    "exchange": "NYSE",
@@ -96808,6 +96792,12 @@
    "name": "Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "RWT$A"
+  },
+  {
+   "symbol": "RWT$B",
+   "name": "Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "RWT$B"
   },
   {
    "symbol": "RWTN",
